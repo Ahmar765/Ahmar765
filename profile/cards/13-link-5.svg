@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="84" viewBox="0 0 172 84" role="img" aria-labelledby="title desc"><title id="title">Stars</title><desc id="desc">Stars.  Reduced motion shows the completed scene.</desc><defs>
+<linearGradient id="ring"><stop stop-color="#FF8A3D"/><stop offset=".5" stop-color="#FFD45C"/><stop offset="1" stop-color="#8FD694"/></linearGradient>
+<linearGradient id="gold"><stop stop-color="#6F491C"/><stop offset=".18" stop-color="#C7973C"/><stop offset=".42" stop-color="#FFF0AA"/><stop offset=".65" stop-color="#D6A342"/><stop offset=".83" stop-color="#FFE9A1"/><stop offset="1" stop-color="#936225"/></linearGradient>
+<linearGradient id="silver"><stop stop-color="#64676B"/><stop offset=".35" stop-color="#F3EEE6"/><stop offset=".65" stop-color="#96989D"/><stop offset="1" stop-color="#D9D7D0"/></linearGradient>
+<linearGradient id="bronze"><stop stop-color="#67442E"/><stop offset=".35" stop-color="#E8B08A"/><stop offset=".65" stop-color="#A37050"/><stop offset="1" stop-color="#DDA17B"/></linearGradient>
+<radialGradient id="ball" cx="30%" cy="22%" r="78%"><stop stop-color="#FFFFFF"/><stop offset=".5" stop-color="#EEE7DD"/><stop offset=".82" stop-color="#C8BEAF"/><stop offset="1" stop-color="#8E8375"/></radialGradient>
+<linearGradient id="wall" x2="0" y2="1"><stop stop-color="#FF8A3D"/><stop offset="1" stop-color="#713B22"/></linearGradient>
+<linearGradient id="shine"><stop stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".16"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<filter id="shadow" x="-60%" y="-60%" width="220%" height="240%"><feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity=".35"/></filter>
+<filter id="glow" x="-30%" y="-200%" width="160%" height="500%"><feDropShadow dx="0" dy="0" stdDeviation="3" flood-color="#FF8A3D" flood-opacity=".8"/></filter>
+<clipPath id="card-clip"><rect x="1" y="1" width="170" height="82" fill="white" rx="18"/></clipPath></defs><style>@font-face{font-family:"Fragment Mono";font-weight:400;font-style:normal;src:url(data:font/woff;base64,d09GRgABAAAAAAXIAA4AAAAABvgAAQABAAAAAAAAAAAAAAAAAAAAAAAAAABHREVGAAAFZAAAABYAAAAWABEABkdQT1MAAAV8AAAAIAAAACBEdkx1R1NVQgAABZwAAAAqAAAAKrj6uPRPUy8yAAABtAAAAFUAAABgYShsBGNtYXAAAAIcAAAAOwAAAEQAdQExZ2FzcAAABVwAAAAIAAAACAAAABBnbHlmAAACaAAAAdgAAAISIMM/pmhlYWQAAAFEAAAANgAAADYgnLJuaGhlYQAAAXwAAAAgAAAAJAY0AZdobXR4AAACDAAAAA4AAAAOA2wBBmxvY2EAAAJYAAAADgAAAA4B8gFvbWF4cAAAAZwAAAAYAAAAIAAJADZuYW1lAAAEQAAAAQQAAAIsMNZHLnBvc3QAAAVEAAAAGAAAACD/nwAzAAEAAAABAtGvK7beXw889QAPA+gAAAAA33617wAAAADffrYSADf/7gJFAssAAAAGAAIAAAAAAAB4nGNgZGBg3vafjYGBKYvBnEGVyZWBkQEVMAIATSIC0XicY2BkYGBgYzBlYGIAARAPBQAABk0AQHicY2BhymKcwMDKwMDUxRTBwMDgDaEZ4xiMGK0YGJi4WTmZmZiYmFgYGBgYGZBAuKsnA8MBhmCGEuZt/9kYGJg3MnLC1DDxMO1mYGBQYOAAANvsCfEAAAACagBYADcATQB8AGEATwAAeJxjYGBgYmBgYGZgYBBhYGZgBNMsDAYMDAwcDBxguWCGRIaS//+hrKL///+v+7/w/0SwWjAAAO4qC6AAAAAAAAA/AIsAqgDkAQkAAHicZdDPb9JgHMfx7/NEntpJlhR4imPThda2OGCQPv1BOyJDYFAHVKWLiJCGhYuH6YwHPczDPJh4Uk+7+E/4d5hw8OzfQKKJVzAwDyZLPvf3Jy9AYC9muIy/ww4AklVVlghNJJOiSBOEyJKqMVFkumUaqqapqmlYFtNFkeLMALe81mH46XFQefng/Uc8QMO+7zHjS/th+eTQe15Cv8r+fiEQ0/FJvTFm56cH/bpZsKJSbNTae8qskQsYOosZdvAmqGAAKJTIkrbKLkP2aqZpyBLh5FWYCgmmayYhHCE0sTxmYWc7HvC5QG+Hu7Xb625O1966e5EAvx6NJ/nrH1KdtNtwdKVZtCu8n1UeeVY1HcE84W5uxLr54jPfO5j/uHvei65f4zK6lku7gOAMADfwJsQAmMDoKp685CGUnnVSx/uDkOvxtml0szj6qtQadgu6Hd6bAyAYL2Z4DW+B+p+p+A9Vlq6QMl1Ef54gp8AqqvLmfu30eMr3SdUt1e5kXzRrJ8PhGL3TdnfkLWltW6iV2v1vpp5RJOnGrXi13AyOlk1/8Rtz+CskARCjsrDSsemlpiCbzGTImU7LTioX3yjScHJx0cPR+vynm49EPC7SPUKs/hn+Ag0kant4nHXQzS5DURTF8d/1GRMPYHSGJdpqQwgmIiQGEhEhMSuu9or2ytUSr+RJ+hyewCOIk0NCmez8k73W3mtvzLs0LZtZwJjEmSXjxFMWvSWetus98YyVbDXxrLPsPPGcWvZqX+nBi0qhq2coaFvT1hac6ckFhyodXX25gaG6Y6WBUnCiUrqTu47uPSNDPaXKo6AWpw49eLStqamriIqRKw3XSn1Nz3JFqp+9jkFM9EVNtxMp+inF8kTC8J3wVK5r5F5HpaVhTUvLjgsHjuxMeL+c9V/e/3eEX8pzeby+iP3wY2uI37jViX8q9RRpWs1TVG5pWNewqW7DjQ1Xf1z4T8oP71BZJHicY2BmAIP/cxiMGBgYGCE8BAAAKpQB0gABAAH//wAPAAEAAAAMAAAAAAAAAAIAAQABAAUAAQAAAAEAAAAKABwAHgABREZMVAAIAAQAAAAA//8AAAAAAAAAAQAAAAoAJgAoAAJERkxUAA5sYXRuABgABAAAAAD//wAAAAAAAAAAAAAAAA==) format("woff");}
+
+text{font-kerning:none;font-variant-ligatures:none;font-feature-settings:"kern" 0,"liga" 0}
+.still{display:none}.motion .spin{animation:spin 22s linear infinite;transform-box:fill-box;transform-origin:center}
+.motion .float{animation:float 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.motion .grow{animation:grow 8s cubic-bezier(.2,.7,.2,1) infinite;transform-box:fill-box;transform-origin:center bottom}
+.motion .pop{animation:pop 8s ease infinite;transform-box:fill-box;transform-origin:center}
+.motion .shine{animation:shine 6s ease-in-out infinite}
+.motion .flip{animation:flip 6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.motion .pulse{animation:pulse 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.motion .tile{animation:tile 14s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.motion .photo{animation:photo 14s ease infinite}
+.motion .scan{animation:scan 14s ease-in-out infinite}
+.motion .message{animation:message 22s ease-in-out infinite;animation-delay:var(--delay)}
+.motion .typing{animation:typing 22s linear infinite;animation-delay:var(--delay)}
+.motion .dot{animation:dot .7s ease-in-out infinite;animation-delay:var(--bounce)}
+.motion .cell{animation:clear 16s linear infinite;transform-box:fill-box;transform-origin:center}
+.motion .turntable{animation:metal 8s ease-in-out infinite}
+.motion .role{animation:role 16s steps(1) infinite,typeclip 4s steps(28) infinite;animation-delay:var(--delay),0s}
+.motion .typewipe{animation:typewipe 4s steps(28) infinite}
+.motion .footer-type{animation:typeclip 12s steps(68) infinite}
+.motion .cursor{animation:blink .8s steps(1) infinite}
+.motion .drop{animation:drop 8s ease infinite;animation-delay:var(--delay);transform-box:fill-box;transform-origin:center}
+.motion .badge{animation:badge 12s ease infinite;animation-delay:var(--delay);animation-fill-mode:backwards;transform-box:fill-box;transform-origin:center}
+.motion .lift{animation:lift 8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{50%{transform:translateY(-7px)}}
+@keyframes grow{0%,6%{transform:scaleY(.02)}20%,90%,100%{transform:scaleY(1)}}
+@keyframes pop{0%,12%{opacity:0;transform:translateY(12px)}24%,100%{opacity:1;transform:translateY(0)}}
+@keyframes shine{0%,25%{transform:translateX(-1400px)}70%,100%{transform:translateX(1400px)}}
+@keyframes flip{0%,65%,100%{transform:scaleX(1)}78%{transform:scaleX(.07)}90%{transform:scaleX(1)}}
+@keyframes pulse{50%{opacity:.55;transform:scale(.94)}}
+@keyframes tile{0%,4%{opacity:0;transform:translate(var(--dx),var(--dy)) rotate(var(--r))}20%,64%{opacity:1;transform:translate(0,0) rotate(0)}72%{opacity:0;transform:translate(0,0)}84%,100%{opacity:0;transform:translate(var(--dx),var(--dy)) rotate(var(--r))}}
+@keyframes photo{0%,23%{opacity:0}31%,65%{opacity:1}76%,100%{opacity:0}}
+@keyframes scan{0%,38%{transform:translateY(-280px);opacity:0}42%{opacity:.6}58%{transform:translateY(280px);opacity:0}100%{opacity:0}}
+@keyframes message{0%,5%{opacity:0;transform:translateY(6px)}7%,84%{opacity:1;transform:translateY(0)}90%,100%{opacity:0}}
+@keyframes typing{0%,4%{opacity:1}5%,100%{opacity:0}}
+@keyframes dot{50%{transform:translateY(-4px)}}
+@keyframes tetris{0%,1%{opacity:0;transform:translateY(-200px)}3%{opacity:1;transform:translateY(5px)}4%,67%{opacity:1;transform:translateY(0) scale(1)}70%{opacity:1;transform:scale(1.25)}74%,100%{opacity:0;transform:scale(.1)}}
+@keyframes clear{0%,76%{opacity:1;transform:scale(1)}80%{opacity:1;transform:scale(1.25)}88%,100%{opacity:0;transform:scale(.1)}}
+@keyframes metal{0%,100%{transform:translateX(-18px)}50%{transform:translateX(18px)}}
+@keyframes role{0%,24.99%{opacity:1}25%,100%{opacity:0}}
+@keyframes typewipe{0%{transform:scaleX(0)}70%,90%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes typeclip{0%{clip-path:inset(0 100% 0 0)}70%,90%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 100% 0 0)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes drop{0%,5%{opacity:0;transform:translateY(-65px)}22%,100%{opacity:1;transform:translateY(0)}}
+@keyframes lift{45%,70%{transform:translateY(-14px)}0%,25%,100%{transform:translateY(0)}}
+@keyframes badge{0%,5%{opacity:0;transform:translateY(-35px) rotate(-50deg) scale(.8)}22%,100%{opacity:1;transform:translateY(0) rotate(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){.motion{display:none}.still{display:inline}*{animation:none!important;transition:none!important}}
+</style><rect x="0.5" y="0.5" width="171" height="83" fill="#0F1012" rx="18" stroke="#26292E"/><g clip-path="url(#card-clip)"><g class="motion"><g transform="translate(18 26) scale(1.0416666666666667)"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#F3EEE6"/></g><text x="53" y="44" fill="#F3EEE6" font-size="11" font-family="Fragment Mono" font-weight="400" text-anchor="start">Stars</text><path d="M18 65H154" fill="none" stroke="#FF8A3D" stroke-width="2" filter="url(#glow)" class="pulse"/></g><g class="still"><g xmlns="http://www.w3.org/2000/svg" transform="translate(18 26) scale(1.0416666666666667)"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#F3EEE6" /></g><text xmlns="http://www.w3.org/2000/svg" x="53" y="44" fill="#F3EEE6" font-size="11" font-family="Fragment Mono" font-weight="400" text-anchor="start">Stars</text><path xmlns="http://www.w3.org/2000/svg" d="M18 65H154" fill="none" stroke="#FF8A3D" stroke-width="2" filter="url(#glow)" class="pulse" /></g></g></svg>

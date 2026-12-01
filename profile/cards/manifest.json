@@ -1,0 +1,2008 @@
+{
+  "static": false,
+  "cards": [
+    {
+      "file": "01-header.svg",
+      "width": 1280,
+      "height": 570,
+      "text": [
+        {
+          "text": "01 / THE PERSON BEHIND THE COMMITS",
+          "x": 40,
+          "y": 42,
+          "width": 252.14,
+          "size": 12
+        },
+        {
+          "text": "SAMPLE DATA \u00b7 2026-12-02",
+          "x": 1076.85,
+          "y": 42,
+          "width": 163.15,
+          "size": 11
+        },
+        {
+          "text": "BUILDING",
+          "x": 202,
+          "y": 426,
+          "width": 49.44,
+          "size": 10
+        },
+        {
+          "text": "~/github $ whoami",
+          "x": 483,
+          "y": 122,
+          "width": 189.11,
+          "size": 18
+        },
+        {
+          "text": "M Ahmar",
+          "x": 478,
+          "y": 207,
+          "width": 317.59,
+          "size": 70
+        },
+        {
+          "text": "Full-stack developer",
+          "x": 0,
+          "y": 0,
+          "width": 296.64,
+          "size": 24
+        },
+        {
+          "text": "Mobile app developer",
+          "x": 0,
+          "y": 0,
+          "width": 296.64,
+          "size": 24
+        },
+        {
+          "text": "Backend builder",
+          "x": 0,
+          "y": 0,
+          "width": 222.48,
+          "size": 24
+        },
+        {
+          "text": "Practical problem solver",
+          "x": 0,
+          "y": 0,
+          "width": 355.97,
+          "size": 24
+        },
+        {
+          "text": "BUILD",
+          "x": 511,
+          "y": 310,
+          "width": 33.99,
+          "size": 11
+        },
+        {
+          "text": "Mobile apps, web interfaces & backend systems",
+          "x": 575,
+          "y": 310,
+          "width": 390.23,
+          "size": 17
+        },
+        {
+          "text": "STACK",
+          "x": 511,
+          "y": 345,
+          "width": 33.99,
+          "size": 11
+        },
+        {
+          "text": "Flutter \u00b7 React Native \u00b7 React \u00b7 PHP \u00b7 Python",
+          "x": 575,
+          "y": 345,
+          "width": 341.55,
+          "size": 17
+        },
+        {
+          "text": "LEARN",
+          "x": 511,
+          "y": 380,
+          "width": 33.99,
+          "size": 11
+        },
+        {
+          "text": "Learning through hands-on projects",
+          "x": 575,
+          "y": 380,
+          "width": 290.36,
+          "size": 17
+        },
+        {
+          "text": "12",
+          "x": 483,
+          "y": 459,
+          "width": 34.05,
+          "size": 35
+        },
+        {
+          "text": "FOLLOWERS",
+          "x": 483,
+          "y": 483,
+          "width": 55.62,
+          "size": 10
+        },
+        {
+          "text": "42",
+          "x": 667,
+          "y": 459,
+          "width": 43.78,
+          "size": 35
+        },
+        {
+          "text": "STARS",
+          "x": 667,
+          "y": 483,
+          "width": 30.9,
+          "size": 10
+        },
+        {
+          "text": "16",
+          "x": 851,
+          "y": 459,
+          "width": 35.77,
+          "size": 35
+        },
+        {
+          "text": "PUBLIC REPOS",
+          "x": 851,
+          "y": 483,
+          "width": 74.16,
+          "size": 10
+        },
+        {
+          "text": "1,021",
+          "x": 1035,
+          "y": 459,
+          "width": 77.52,
+          "size": 35
+        },
+        {
+          "text": "THIS YEAR",
+          "x": 1035,
+          "y": 483,
+          "width": 55.62,
+          "size": 10
+        },
+        {
+          "text": "OPEN SOURCE / BUILT WITH INTENTION",
+          "x": 40,
+          "y": 547,
+          "width": 231.13,
+          "size": 11
+        },
+        {
+          "text": "Saved GitHub avatar",
+          "x": 1110.84,
+          "y": 547,
+          "width": 129.16,
+          "size": 11
+        }
+      ],
+      "fonts": {
+        "500": " &,-FHLMNPRabcdefghijklmnoprstuvwy\u00b7",
+        "800": " ,01246AMahmr",
+        "mono": " $-/0126ABCDEFGHIKLMNOPRSTUWYabcdeghiklmnoprstuvw~\u00b7"
+      }
+    },
+    {
+      "file": "02-about.svg",
+      "width": 1280,
+      "height": 800,
+      "text": [
+        {
+          "text": "02 / ABOUT / CHAT.LOG",
+          "x": 40,
+          "y": 43,
+          "width": 155.74,
+          "size": 12
+        },
+        {
+          "text": "A little context.",
+          "x": 40,
+          "y": 85,
+          "width": 254.08,
+          "size": 34
+        },
+        {
+          "text": "M Ahmar",
+          "x": 99,
+          "y": 131,
+          "width": 71.41,
+          "size": 16
+        },
+        {
+          "text": "online \u00b7 usually replies in a commit",
+          "x": 99,
+          "y": 151,
+          "width": 266.98,
+          "size": 12
+        },
+        {
+          "text": "What do you build?",
+          "x": 60,
+          "y": 226,
+          "width": 180.56,
+          "size": 20
+        },
+        {
+          "text": "Mobile apps, web interfaces & backend systems.",
+          "x": 756.98,
+          "y": 296,
+          "width": 463.02,
+          "size": 20
+        },
+        {
+          "text": "Your everyday stack?",
+          "x": 60,
+          "y": 366,
+          "width": 203.6,
+          "size": 20
+        },
+        {
+          "text": "Flutter, React Native, React, PHP & Python.",
+          "x": 819.68,
+          "y": 436,
+          "width": 400.32,
+          "size": 20
+        },
+        {
+          "text": "What are you working on?",
+          "x": 60,
+          "y": 506,
+          "width": 246.42,
+          "size": 20
+        },
+        {
+          "text": "Practical products, useful tools & better workflows.",
+          "x": 733.06,
+          "y": 576,
+          "width": 486.94,
+          "size": 20
+        },
+        {
+          "text": "Best way to reach you?",
+          "x": 60,
+          "y": 646,
+          "width": 220.44,
+          "size": 20
+        },
+        {
+          "text": "Email or LinkedIn. Links are just below.",
+          "x": 856.86,
+          "y": 716,
+          "width": 363.14,
+          "size": 20
+        },
+        {
+          "text": "COMMIT SMALL. KEEP BUILDING.",
+          "x": 40,
+          "y": 774,
+          "width": 190.34,
+          "size": 11
+        }
+      ],
+      "fonts": {
+        "500": " &,.?BEFHILMNPRWYabcdefghijklmnoprstuvwy",
+        "700": " AMahmr",
+        "800": " .Aceilnotx",
+        "mono": " ./02ABCDEGHIKLMNOPSTUaceilmnoprstuy\u00b7"
+      }
+    },
+    {
+      "file": "03-tech.svg",
+      "width": 1280,
+      "height": 570,
+      "text": [
+        {
+          "text": "03 / CORE SKILLS + ECOSYSTEM",
+          "x": 40,
+          "y": 43,
+          "width": 207.65,
+          "size": 12
+        },
+        {
+          "text": "The tools around the work.",
+          "x": 40,
+          "y": 85,
+          "width": 447.92,
+          "size": 34
+        },
+        {
+          "text": "MOBILE & INTERFACES",
+          "x": 155.68,
+          "y": 136,
+          "width": 152.65,
+          "size": 13
+        },
+        {
+          "text": "01",
+          "x": 209.34,
+          "y": 291,
+          "width": 45.32,
+          "size": 44
+        },
+        {
+          "text": "Flutter",
+          "x": 86,
+          "y": 406,
+          "width": 47.59,
+          "size": 11
+        },
+        {
+          "text": "Dart",
+          "x": 201,
+          "y": 406,
+          "width": 27.19,
+          "size": 11
+        },
+        {
+          "text": "React",
+          "x": 316,
+          "y": 406,
+          "width": 33.99,
+          "size": 11
+        },
+        {
+          "text": "JavaScript",
+          "x": 86,
+          "y": 437,
+          "width": 67.98,
+          "size": 11
+        },
+        {
+          "text": "TypeScript",
+          "x": 201,
+          "y": 437,
+          "width": 67.98,
+          "size": 11
+        },
+        {
+          "text": "HTML",
+          "x": 316,
+          "y": 437,
+          "width": 27.19,
+          "size": 11
+        },
+        {
+          "text": "CSS",
+          "x": 86,
+          "y": 468,
+          "width": 20.39,
+          "size": 11
+        },
+        {
+          "text": "Tailwind",
+          "x": 201,
+          "y": 468,
+          "width": 54.38,
+          "size": 11
+        },
+        {
+          "text": "Bootstrap",
+          "x": 316,
+          "y": 468,
+          "width": 61.18,
+          "size": 11
+        },
+        {
+          "text": "Next.js",
+          "x": 86,
+          "y": 499,
+          "width": 47.59,
+          "size": 11
+        },
+        {
+          "text": "Vite",
+          "x": 201,
+          "y": 499,
+          "width": 27.19,
+          "size": 11
+        },
+        {
+          "text": "Expo",
+          "x": 316,
+          "y": 499,
+          "width": 27.19,
+          "size": 11
+        },
+        {
+          "text": "BACKENDS & DATA",
+          "x": 579.75,
+          "y": 136,
+          "width": 120.51,
+          "size": 13
+        },
+        {
+          "text": "02",
+          "x": 611.77,
+          "y": 291,
+          "width": 56.45,
+          "size": 44
+        },
+        {
+          "text": "PHP",
+          "x": 494,
+          "y": 406,
+          "width": 20.39,
+          "size": 11
+        },
+        {
+          "text": "Python",
+          "x": 609,
+          "y": 406,
+          "width": 40.79,
+          "size": 11
+        },
+        {
+          "text": "Flask",
+          "x": 724,
+          "y": 406,
+          "width": 33.99,
+          "size": 11
+        },
+        {
+          "text": "FastAPI",
+          "x": 494,
+          "y": 437,
+          "width": 47.59,
+          "size": 11
+        },
+        {
+          "text": "Node.js",
+          "x": 609,
+          "y": 437,
+          "width": 47.59,
+          "size": 11
+        },
+        {
+          "text": "Express",
+          "x": 724,
+          "y": 437,
+          "width": 47.59,
+          "size": 11
+        },
+        {
+          "text": "Laravel",
+          "x": 494,
+          "y": 468,
+          "width": 47.59,
+          "size": 11
+        },
+        {
+          "text": "MySQL",
+          "x": 609,
+          "y": 468,
+          "width": 33.99,
+          "size": 11
+        },
+        {
+          "text": "PostgreSQL",
+          "x": 724,
+          "y": 468,
+          "width": 67.98,
+          "size": 11
+        },
+        {
+          "text": "MongoDB",
+          "x": 494,
+          "y": 499,
+          "width": 47.59,
+          "size": 11
+        },
+        {
+          "text": "Firebase",
+          "x": 609,
+          "y": 499,
+          "width": 54.38,
+          "size": 11
+        },
+        {
+          "text": "Redis",
+          "x": 724,
+          "y": 499,
+          "width": 33.99,
+          "size": 11
+        },
+        {
+          "text": "DELIVERY & TOOLING",
+          "x": 975.69,
+          "y": 136,
+          "width": 144.61,
+          "size": 13
+        },
+        {
+          "text": "03",
+          "x": 1019.82,
+          "y": 291,
+          "width": 56.36,
+          "size": 44
+        },
+        {
+          "text": "Git",
+          "x": 902,
+          "y": 406,
+          "width": 20.39,
+          "size": 11
+        },
+        {
+          "text": "GitHub",
+          "x": 1017,
+          "y": 406,
+          "width": 40.79,
+          "size": 11
+        },
+        {
+          "text": "Docker",
+          "x": 1132,
+          "y": 406,
+          "width": 40.79,
+          "size": 11
+        },
+        {
+          "text": "Linux",
+          "x": 902,
+          "y": 437,
+          "width": 33.99,
+          "size": 11
+        },
+        {
+          "text": "Ubuntu",
+          "x": 1017,
+          "y": 437,
+          "width": 40.79,
+          "size": 11
+        },
+        {
+          "text": "Vercel",
+          "x": 1132,
+          "y": 437,
+          "width": 40.79,
+          "size": 11
+        },
+        {
+          "text": "Netlify",
+          "x": 902,
+          "y": 468,
+          "width": 47.59,
+          "size": 11
+        },
+        {
+          "text": "Postman",
+          "x": 1017,
+          "y": 468,
+          "width": 47.59,
+          "size": 11
+        },
+        {
+          "text": "Figma",
+          "x": 1132,
+          "y": 468,
+          "width": 33.99,
+          "size": 11
+        },
+        {
+          "text": "Android",
+          "x": 902,
+          "y": 499,
+          "width": 47.59,
+          "size": 11
+        },
+        {
+          "text": "NGINX",
+          "x": 1017,
+          "y": 499,
+          "width": 33.99,
+          "size": 11
+        },
+        {
+          "text": "SQLite",
+          "x": 1132,
+          "y": 499,
+          "width": 40.79,
+          "size": 11
+        },
+        {
+          "text": "CORE: FLUTTER \u00b7 REACT NATIVE \u00b7 REACT \u00b7 PHP \u00b7 PYTHON / OTHER TOOLS: ECOSYSTEM INVENTORY",
+          "x": 40,
+          "y": 548,
+          "width": 584.63,
+          "size": 11
+        }
+      ],
+      "fonts": {
+        "800": " .0123Tadehklnorstuw",
+        "mono": " &+./03:ABCDEFGHIJKLMNOPQRSTUVXYabcdefghijklmnoprstuvwxy\u00b7"
+      }
+    },
+    {
+      "file": "04-stats.svg",
+      "width": 630,
+      "height": 470,
+      "text": [
+        {
+          "text": "04A / GITHUB / STATS",
+          "x": 40,
+          "y": 43,
+          "width": 148.32,
+          "size": 12
+        },
+        {
+          "text": "Work, in numbers.",
+          "x": 40,
+          "y": 85,
+          "width": 305.08,
+          "size": 34
+        },
+        {
+          "text": "SAMPLE DATA \u00b7 2026-12-02",
+          "x": 430.85,
+          "y": 42,
+          "width": 163.15,
+          "size": 11
+        },
+        {
+          "text": "COMMITS: 12 MONTHS / OTHER METRICS: TOTAL",
+          "x": 40,
+          "y": 113,
+          "width": 253.38,
+          "size": 10
+        },
+        {
+          "text": "728",
+          "x": 59.2,
+          "y": 155.0,
+          "width": 33.59,
+          "size": 19
+        },
+        {
+          "text": "Commits",
+          "x": 50.04,
+          "y": 374,
+          "width": 51.91,
+          "size": 12
+        },
+        {
+          "text": "34",
+          "x": 141.31,
+          "y": 213.96069824257387,
+          "width": 23.37,
+          "size": 19
+        },
+        {
+          "text": "PRs",
+          "x": 141.88,
+          "y": 374,
+          "width": 22.25,
+          "size": 12
+        },
+        {
+          "text": "19",
+          "x": 220.52,
+          "y": 224.82756207230204,
+          "width": 18.96,
+          "size": 19
+        },
+        {
+          "text": "Issues",
+          "x": 207.75,
+          "y": 374,
+          "width": 44.5,
+          "size": 12
+        },
+        {
+          "text": "42",
+          "x": 295.34,
+          "y": 209.96337313071615,
+          "width": 23.31,
+          "size": 19
+        },
+        {
+          "text": "Stars",
+          "x": 288.46,
+          "y": 374,
+          "width": 37.08,
+          "size": 12
+        },
+        {
+          "text": "A-",
+          "x": 470.51,
+          "y": 253,
+          "width": 44.98,
+          "size": 42
+        },
+        {
+          "text": "LOCAL RANK",
+          "x": 459.01,
+          "y": 337,
+          "width": 67.98,
+          "size": 11
+        },
+        {
+          "text": "9 repositories contributed to",
+          "x": 40,
+          "y": 417,
+          "width": 205.78,
+          "size": 15
+        },
+        {
+          "text": "Rank is a local heuristic, not a GitHub award.",
+          "x": 40,
+          "y": 444,
+          "width": 284.28,
+          "size": 10
+        }
+      ],
+      "fonts": {
+        "500": " 9bcdeinoprstu",
+        "700": "1234789",
+        "800": " ,-.AWbeikmnorsu",
+        "mono": " ,-./01246:ABCDEGHIKLMNOPRSTUabcdehiklmnorstuw\u00b7"
+      }
+    },
+    {
+      "file": "05-languages.svg",
+      "width": 630,
+      "height": 470,
+      "text": [
+        {
+          "text": "04B / GITHUB / LANGUAGES",
+          "x": 40,
+          "y": 43,
+          "width": 177.98,
+          "size": 12
+        },
+        {
+          "text": "Languages, by bytes.",
+          "x": 40,
+          "y": 85,
+          "width": 349.86,
+          "size": 34
+        },
+        {
+          "text": "SAMPLE DATA \u00b7 2026-12-02",
+          "x": 430.85,
+          "y": 42,
+          "width": 163.15,
+          "size": 11
+        },
+        {
+          "text": "Python",
+          "x": 178.56,
+          "y": 241,
+          "width": 74.89,
+          "size": 21
+        },
+        {
+          "text": "39% OF BYTES",
+          "x": 178.92,
+          "y": 262,
+          "width": 74.16,
+          "size": 10
+        },
+        {
+          "text": "Python",
+          "x": 423,
+          "y": 173,
+          "width": 52.74,
+          "size": 15
+        },
+        {
+          "text": "39.0%",
+          "x": 552.92,
+          "y": 173,
+          "width": 37.08,
+          "size": 12
+        },
+        {
+          "text": "JavaScript",
+          "x": 423,
+          "y": 211,
+          "width": 76.19,
+          "size": 15
+        },
+        {
+          "text": "26.0%",
+          "x": 552.92,
+          "y": 211,
+          "width": 37.08,
+          "size": 12
+        },
+        {
+          "text": "TypeScript",
+          "x": 423,
+          "y": 249,
+          "width": 80.34,
+          "size": 15
+        },
+        {
+          "text": "20.0%",
+          "x": 552.92,
+          "y": 249,
+          "width": 37.08,
+          "size": 12
+        },
+        {
+          "text": "Dart",
+          "x": 423,
+          "y": 287,
+          "width": 31.74,
+          "size": 15
+        },
+        {
+          "text": "10.0%",
+          "x": 552.92,
+          "y": 287,
+          "width": 37.08,
+          "size": 12
+        },
+        {
+          "text": "PHP",
+          "x": 423,
+          "y": 325,
+          "width": 30.23,
+          "size": 15
+        },
+        {
+          "text": "5.0%",
+          "x": 560.34,
+          "y": 325,
+          "width": 29.66,
+          "size": 12
+        },
+        {
+          "text": "Owned public repositories \u00b7 forks excluded",
+          "x": 40,
+          "y": 417,
+          "width": 283.3,
+          "size": 14
+        },
+        {
+          "text": "Bytes reflect repository contents, not proficiency.",
+          "x": 40,
+          "y": 444,
+          "width": 315.18,
+          "size": 10
+        }
+      ],
+      "fonts": {
+        "500": " Obcdefiklnoprstuwx\u00b7",
+        "700": "DHJPSTacehinoprtvy",
+        "800": " ,.LPabeghnostuy",
+        "mono": " %,-./01234569ABDEFGHILMNOPSTUYcefilnoprsty\u00b7"
+      }
+    },
+    {
+      "file": "06-streak.svg",
+      "width": 1280,
+      "height": 340,
+      "text": [
+        {
+          "text": "05 / CONTRIBUTION / STREAK",
+          "x": 40,
+          "y": 43,
+          "width": 192.82,
+          "size": 12
+        },
+        {
+          "text": "Consistency compounds.",
+          "x": 40,
+          "y": 85,
+          "width": 424.83,
+          "size": 34
+        },
+        {
+          "text": "SAMPLE DATA \u00b7 2026-12-02",
+          "x": 1080.85,
+          "y": 42,
+          "width": 163.15,
+          "size": 11
+        },
+        {
+          "text": "1,021",
+          "x": 160.19,
+          "y": 215,
+          "width": 119.61,
+          "size": 54
+        },
+        {
+          "text": "TOTAL CONTRIBUTIONS",
+          "x": 149.55,
+          "y": 248,
+          "width": 140.9,
+          "size": 12
+        },
+        {
+          "text": "1",
+          "x": 630.28,
+          "y": 215,
+          "width": 19.44,
+          "size": 54
+        },
+        {
+          "text": "CURRENT STREAK",
+          "x": 588.09,
+          "y": 248,
+          "width": 103.82,
+          "size": 12
+        },
+        {
+          "text": "12",
+          "x": 1038.73,
+          "y": 215,
+          "width": 52.54,
+          "size": 54
+        },
+        {
+          "text": "LONGEST STREAK",
+          "x": 1013.09,
+          "y": 248,
+          "width": 103.82,
+          "size": 12
+        },
+        {
+          "text": "2025-12-03 \u2014 2026-12-02",
+          "x": 141.82,
+          "y": 282,
+          "width": 156.35,
+          "size": 11
+        },
+        {
+          "text": "02 Dec 2026 \u2014 02 Dec 2026",
+          "x": 562.75,
+          "y": 282,
+          "width": 154.5,
+          "size": 10
+        },
+        {
+          "text": "03 Mar 2026 \u2014 14 Mar 2026",
+          "x": 987.75,
+          "y": 282,
+          "width": 154.5,
+          "size": 10
+        }
+      ],
+      "fonts": {
+        "800": " ,.012Ccdeimnopstuy",
+        "mono": " -/0123456ABCDEGIKLMNOPRSTUacer\u00b7\u2014"
+      }
+    },
+    {
+      "file": "07-tetris.svg",
+      "width": 1280,
+      "height": 420,
+      "text": [
+        {
+          "text": "06 / CONTRIBUTION / TETRIS",
+          "x": 40,
+          "y": 43,
+          "width": 192.82,
+          "size": 12
+        },
+        {
+          "text": "A year. One block at a time.",
+          "x": 40,
+          "y": 85,
+          "width": 452.27,
+          "size": 34
+        },
+        {
+          "text": "SAMPLE DATA \u00b7 2026-12-02",
+          "x": 1080.85,
+          "y": 42,
+          "width": 163.15,
+          "size": 11
+        },
+        {
+          "text": "Dec",
+          "x": 96,
+          "y": 174,
+          "width": 20.39,
+          "size": 11
+        },
+        {
+          "text": "Jan",
+          "x": 180,
+          "y": 174,
+          "width": 20.39,
+          "size": 11
+        },
+        {
+          "text": "Feb",
+          "x": 285,
+          "y": 174,
+          "width": 20.39,
+          "size": 11
+        },
+        {
+          "text": "Mar",
+          "x": 369,
+          "y": 174,
+          "width": 20.39,
+          "size": 11
+        },
+        {
+          "text": "Apr",
+          "x": 453,
+          "y": 174,
+          "width": 20.39,
+          "size": 11
+        },
+        {
+          "text": "May",
+          "x": 537,
+          "y": 174,
+          "width": 20.39,
+          "size": 11
+        },
+        {
+          "text": "Jun",
+          "x": 642,
+          "y": 174,
+          "width": 20.39,
+          "size": 11
+        },
+        {
+          "text": "Jul",
+          "x": 726,
+          "y": 174,
+          "width": 20.39,
+          "size": 11
+        },
+        {
+          "text": "Aug",
+          "x": 810,
+          "y": 174,
+          "width": 20.39,
+          "size": 11
+        },
+        {
+          "text": "Sep",
+          "x": 915,
+          "y": 174,
+          "width": 20.39,
+          "size": 11
+        },
+        {
+          "text": "Oct",
+          "x": 999,
+          "y": 174,
+          "width": 20.39,
+          "size": 11
+        },
+        {
+          "text": "Nov",
+          "x": 1104,
+          "y": 174,
+          "width": 20.39,
+          "size": 11
+        },
+        {
+          "text": "Dec",
+          "x": 1188,
+          "y": 174,
+          "width": 20.39,
+          "size": 11
+        },
+        {
+          "text": "Mon",
+          "x": 48,
+          "y": 221,
+          "width": 20.39,
+          "size": 11
+        },
+        {
+          "text": "Wed",
+          "x": 48,
+          "y": 263,
+          "width": 20.39,
+          "size": 11
+        },
+        {
+          "text": "Fri",
+          "x": 48,
+          "y": 305,
+          "width": 20.39,
+          "size": 11
+        },
+        {
+          "text": "PEAK / 18 contributions \u00b7 10 Dec 2025",
+          "x": 96,
+          "y": 371,
+          "width": 274.39,
+          "size": 12
+        },
+        {
+          "text": "Less",
+          "x": 966,
+          "y": 371,
+          "width": 24.72,
+          "size": 10
+        },
+        {
+          "text": "More",
+          "x": 1160,
+          "y": 371,
+          "width": 24.72,
+          "size": 10
+        },
+        {
+          "text": "Today is outlined \u00b7 hover a cell for its date and count",
+          "x": 96,
+          "y": 399,
+          "width": 373.89,
+          "size": 11
+        }
+      ],
+      "fonts": {
+        "800": " .AOabceiklmnorty",
+        "mono": " -/012568ABCDEFIJKLMNOPRSTUWabcdefghilnoprstuvy\u00b7"
+      }
+    },
+    {
+      "file": "08-activity.svg",
+      "width": 1280,
+      "height": 450,
+      "text": [
+        {
+          "text": "07 / ACTIVITY / 60 DAYS",
+          "x": 40,
+          "y": 43,
+          "width": 170.57,
+          "size": 12
+        },
+        {
+          "text": "The shape of showing up.",
+          "x": 40,
+          "y": 85,
+          "width": 424.93,
+          "size": 34
+        },
+        {
+          "text": "SAMPLE DATA \u00b7 2026-12-02",
+          "x": 1080.85,
+          "y": 42,
+          "width": 163.15,
+          "size": 11
+        },
+        {
+          "text": "PEAK / 18 contribs",
+          "x": 84,
+          "y": 125.0,
+          "width": 122.36,
+          "size": 11
+        },
+        {
+          "text": "2026-10-04",
+          "x": 72,
+          "y": 399,
+          "width": 67.98,
+          "size": 11
+        },
+        {
+          "text": "2026-12-02",
+          "x": 1142.02,
+          "y": 399,
+          "width": 67.98,
+          "size": 11
+        },
+        {
+          "text": "Daily contribution counts \u00b7 linear height \u00b7 isometric projection",
+          "x": 72,
+          "y": 428,
+          "width": 435.07,
+          "size": 11
+        }
+      ],
+      "fonts": {
+        "800": " .Taefghinopsuw",
+        "mono": " -/0124678ACDEIKLMPSTVYabceghijlmnoprstuy\u00b7"
+      }
+    },
+    {
+      "file": "09-trophies.svg",
+      "width": 1280,
+      "height": 440,
+      "text": [
+        {
+          "text": "08 / TROPHY / CABINET",
+          "x": 40,
+          "y": 43,
+          "width": 155.74,
+          "size": 12
+        },
+        {
+          "text": "Milestones with a little weight.",
+          "x": 40,
+          "y": 85,
+          "width": 512.48,
+          "size": 34
+        },
+        {
+          "text": "SAMPLE DATA \u00b7 2026-12-02",
+          "x": 1080.85,
+          "y": 42,
+          "width": 163.15,
+          "size": 11
+        },
+        {
+          "text": "SILVER",
+          "x": 102.31,
+          "y": 202,
+          "width": 33.37,
+          "size": 9
+        },
+        {
+          "text": "Commits",
+          "x": 81.61,
+          "y": 345,
+          "width": 74.78,
+          "size": 17
+        },
+        {
+          "text": "728 / 2,000",
+          "x": 81.61,
+          "y": 371,
+          "width": 74.78,
+          "size": 11
+        },
+        {
+          "text": "BRONZE",
+          "x": 276.31,
+          "y": 202,
+          "width": 33.37,
+          "size": 9
+        },
+        {
+          "text": "Stars",
+          "x": 270.8,
+          "y": 345,
+          "width": 44.4,
+          "size": 17
+        },
+        {
+          "text": "42 / 50",
+          "x": 269.21,
+          "y": 371,
+          "width": 47.59,
+          "size": 11
+        },
+        {
+          "text": "SILVER",
+          "x": 450.31,
+          "y": 202,
+          "width": 33.37,
+          "size": 9
+        },
+        {
+          "text": "PRs",
+          "x": 451.11,
+          "y": 345,
+          "width": 31.77,
+          "size": 17
+        },
+        {
+          "text": "34 / 100",
+          "x": 439.81,
+          "y": 371,
+          "width": 54.38,
+          "size": 11
+        },
+        {
+          "text": "SILVER",
+          "x": 624.31,
+          "y": 202,
+          "width": 33.37,
+          "size": 9
+        },
+        {
+          "text": "Repos",
+          "x": 615.07,
+          "y": 345,
+          "width": 51.87,
+          "size": 17
+        },
+        {
+          "text": "16 / 30",
+          "x": 617.21,
+          "y": 371,
+          "width": 47.59,
+          "size": 11
+        },
+        {
+          "text": "BRONZE",
+          "x": 798.31,
+          "y": 202,
+          "width": 33.37,
+          "size": 9
+        },
+        {
+          "text": "Followers",
+          "x": 774.36,
+          "y": 345,
+          "width": 81.28,
+          "size": 17
+        },
+        {
+          "text": "12 / 25",
+          "x": 791.21,
+          "y": 371,
+          "width": 47.59,
+          "size": 11
+        },
+        {
+          "text": "BRONZE",
+          "x": 972.31,
+          "y": 202,
+          "width": 33.37,
+          "size": 9
+        },
+        {
+          "text": "Issues",
+          "x": 962.41,
+          "y": 345,
+          "width": 53.18,
+          "size": 17
+        },
+        {
+          "text": "19 / 50",
+          "x": 965.21,
+          "y": 371,
+          "width": 47.59,
+          "size": 11
+        },
+        {
+          "text": "SILVER",
+          "x": 1146.31,
+          "y": 202,
+          "width": 33.37,
+          "size": 9
+        },
+        {
+          "text": "Years",
+          "x": 1139.32,
+          "y": 345,
+          "width": 47.36,
+          "size": 17
+        },
+        {
+          "text": "3 / 5",
+          "x": 1146.01,
+          "y": 371,
+          "width": 33.99,
+          "size": 11
+        },
+        {
+          "text": "LOCAL MILESTONES / commits use the last 12 months; years use account age.",
+          "x": 40,
+          "y": 425,
+          "width": 451.14,
+          "size": 10
+        }
+      ],
+      "fonts": {
+        "700": "CFIPRSYaeilmoprstuw",
+        "800": " .Maeghilnostw",
+        "mono": " ,-./0123456789;ABCDEHILMNOPRSTVYZaceghilmnorstuy\u00b7"
+      }
+    },
+    {
+      "file": "10-achievements.svg",
+      "width": 1280,
+      "height": 360,
+      "text": [
+        {
+          "text": "09 / GITHUB / ACHIEVEMENTS",
+          "x": 40,
+          "y": 43,
+          "width": 192.82,
+          "size": 12
+        },
+        {
+          "text": "Little badges. Real curiosity.",
+          "x": 40,
+          "y": 85,
+          "width": 470.42,
+          "size": 34
+        },
+        {
+          "text": "SAMPLE BADGES \u00b7 SCRAPE UNAVAILABLE",
+          "x": 1012.87,
+          "y": 42,
+          "width": 231.13,
+          "size": 11
+        },
+        {
+          "text": "x2",
+          "x": 136.2,
+          "y": 172,
+          "width": 13.6,
+          "size": 11
+        },
+        {
+          "text": "Pull Shark",
+          "x": 62.96,
+          "y": 292,
+          "width": 74.09,
+          "size": 15
+        },
+        {
+          "text": "Quickdraw",
+          "x": 276.24,
+          "y": 292,
+          "width": 79.52,
+          "size": 15
+        },
+        {
+          "text": "YOLO",
+          "x": 512.54,
+          "y": 292,
+          "width": 38.91,
+          "size": 15
+        },
+        {
+          "text": "x3",
+          "x": 784.2,
+          "y": 172,
+          "width": 13.6,
+          "size": 11
+        },
+        {
+          "text": "Pair Extraordinaire",
+          "x": 678.66,
+          "y": 292,
+          "width": 138.67,
+          "size": 15
+        },
+        {
+          "text": "Starstruck",
+          "x": 924.84,
+          "y": 292,
+          "width": 78.33,
+          "size": 15
+        },
+        {
+          "text": "x2",
+          "x": 1216.2,
+          "y": 172,
+          "width": 13.6,
+          "size": 11
+        },
+        {
+          "text": "Galaxy Brain",
+          "x": 1133.68,
+          "y": 292,
+          "width": 92.64,
+          "size": 15
+        },
+        {
+          "text": "Original glyphs / badge names and tiers follow the public profile when available.",
+          "x": 40,
+          "y": 340,
+          "width": 500.58,
+          "size": 10
+        }
+      ],
+      "fonts": {
+        "700": " BEGLOPQSYacdehiklnorstuwxy",
+        "800": " .LRabcdegilorstuy",
+        "mono": " ./0239ABCDEGHILMNOPRSTUVabcdefghilmnoprstuvwxy\u00b7"
+      }
+    },
+    {
+      "file": "11-coding-1.svg",
+      "width": 630,
+      "height": 265,
+      "text": [
+        {
+          "text": "LeetCode",
+          "x": 80,
+          "y": 56,
+          "width": 120.17,
+          "size": 26
+        },
+        {
+          "text": "Not connected",
+          "x": 33,
+          "y": 127,
+          "width": 262.8,
+          "size": 36
+        },
+        {
+          "text": "No account or counts supplied.",
+          "x": 33,
+          "y": 165,
+          "width": 221.5,
+          "size": 15
+        },
+        {
+          "text": "READY WHEN YOU ARE",
+          "x": 33,
+          "y": 238,
+          "width": 122.36,
+          "size": 11
+        }
+      ],
+      "fonts": {
+        "500": " .Nacdeilnoprstu",
+        "800": " CLNcdenot",
+        "mono": " ADEHNORUWY"
+      }
+    },
+    {
+      "file": "11-coding-2.svg",
+      "width": 630,
+      "height": 265,
+      "text": [
+        {
+          "text": "CodeChef",
+          "x": 80,
+          "y": 56,
+          "width": 126.26,
+          "size": 26
+        },
+        {
+          "text": "Not connected",
+          "x": 33,
+          "y": 127,
+          "width": 262.8,
+          "size": 36
+        },
+        {
+          "text": "No account or counts supplied.",
+          "x": 33,
+          "y": 165,
+          "width": 221.5,
+          "size": 15
+        },
+        {
+          "text": "READY WHEN YOU ARE",
+          "x": 33,
+          "y": 238,
+          "width": 122.36,
+          "size": 11
+        }
+      ],
+      "fonts": {
+        "500": " .Nacdeilnoprstu",
+        "800": " CNcdefhnot",
+        "mono": " ADEHNORUWY"
+      }
+    },
+    {
+      "file": "11-coding-3.svg",
+      "width": 630,
+      "height": 265,
+      "text": [
+        {
+          "text": "GeeksforGeeks",
+          "x": 80,
+          "y": 56,
+          "width": 197.08,
+          "size": 26
+        },
+        {
+          "text": "Not connected",
+          "x": 33,
+          "y": 127,
+          "width": 262.8,
+          "size": 36
+        },
+        {
+          "text": "No account or counts supplied.",
+          "x": 33,
+          "y": 165,
+          "width": 221.5,
+          "size": 15
+        },
+        {
+          "text": "READY WHEN YOU ARE",
+          "x": 33,
+          "y": 238,
+          "width": 122.36,
+          "size": 11
+        }
+      ],
+      "fonts": {
+        "500": " .Nacdeilnoprstu",
+        "800": " GNcdefknorst",
+        "mono": " ADEHNORUWY"
+      }
+    },
+    {
+      "file": "11-coding-4.svg",
+      "width": 630,
+      "height": 265,
+      "text": [
+        {
+          "text": "HackerRank",
+          "x": 80,
+          "y": 56,
+          "width": 157.69,
+          "size": 26
+        },
+        {
+          "text": "Not connected",
+          "x": 33,
+          "y": 127,
+          "width": 262.8,
+          "size": 36
+        },
+        {
+          "text": "No account or counts supplied.",
+          "x": 33,
+          "y": 165,
+          "width": 221.5,
+          "size": 15
+        },
+        {
+          "text": "READY WHEN YOU ARE",
+          "x": 33,
+          "y": 238,
+          "width": 122.36,
+          "size": 11
+        }
+      ],
+      "fonts": {
+        "500": " .Nacdeilnoprstu",
+        "800": " HNRacdeknort",
+        "mono": " ADEHNORUWY"
+      }
+    },
+    {
+      "file": "12-project-1.svg",
+      "width": 630,
+      "height": 300,
+      "text": [
+        {
+          "text": "Public",
+          "x": 533.61,
+          "y": 48,
+          "width": 40.79,
+          "size": 11
+        },
+        {
+          "text": "Reporting-System",
+          "x": 33,
+          "y": 105,
+          "width": 280.64,
+          "size": 31
+        },
+        {
+          "text": "Cadence: team reporting, performance analytics and a sales",
+          "x": 33,
+          "y": 153,
+          "width": 541.06,
+          "size": 19
+        },
+        {
+          "text": "CRM with Firebase deployment.",
+          "x": 33,
+          "y": 180,
+          "width": 286.54,
+          "size": 19
+        },
+        {
+          "text": "TypeScript",
+          "x": 49,
+          "y": 242,
+          "width": 74.16,
+          "size": 12
+        },
+        {
+          "text": "VIEW SOURCE >",
+          "x": 503.63,
+          "y": 271,
+          "width": 88.37,
+          "size": 11
+        }
+      ],
+      "fonts": {
+        "500": " ,.:CFMRabcdefghilmnoprstwy",
+        "800": "-RSegimnoprsty",
+        "mono": " >CEIOPRSTUVWbceilprtuy"
+      }
+    },
+    {
+      "file": "12-project-2.svg",
+      "width": 630,
+      "height": 300,
+      "text": [
+        {
+          "text": "Public",
+          "x": 533.61,
+          "y": 48,
+          "width": 40.79,
+          "size": 11
+        },
+        {
+          "text": "opportunity-radar",
+          "x": 33,
+          "y": 105,
+          "width": 280.21,
+          "size": 31
+        },
+        {
+          "text": "Business discovery and spreadsheet verification",
+          "x": 33,
+          "y": 153,
+          "width": 439.85,
+          "size": 19
+        },
+        {
+          "text": "Python",
+          "x": 49,
+          "y": 242,
+          "width": 44.5,
+          "size": 12
+        },
+        {
+          "text": "VIEW SOURCE >",
+          "x": 503.63,
+          "y": 271,
+          "width": 88.37,
+          "size": 11
+        }
+      ],
+      "fonts": {
+        "500": " Bacdefhinoprstuvy",
+        "800": "-adinoprtuy",
+        "mono": " >CEIOPRSUVWbchilnotuy"
+      }
+    },
+    {
+      "file": "12-project-3.svg",
+      "width": 630,
+      "height": 300,
+      "text": [
+        {
+          "text": "Public",
+          "x": 533.61,
+          "y": 48,
+          "width": 40.79,
+          "size": 11
+        },
+        {
+          "text": "Billing-system",
+          "x": 33,
+          "y": 105,
+          "width": 220.13,
+          "size": 31
+        },
+        {
+          "text": "Almaxi: desktop sales, invoicing and receipt printing, built",
+          "x": 33,
+          "y": 153,
+          "width": 514.77,
+          "size": 19
+        },
+        {
+          "text": "with Electron and local JSON storage.",
+          "x": 33,
+          "y": 180,
+          "width": 334.99,
+          "size": 19
+        },
+        {
+          "text": "JavaScript",
+          "x": 49,
+          "y": 242,
+          "width": 74.16,
+          "size": 12
+        },
+        {
+          "text": "VIEW SOURCE >",
+          "x": 503.63,
+          "y": 271,
+          "width": 88.37,
+          "size": 11
+        }
+      ],
+      "fonts": {
+        "500": " ,.:AEJNOSabcdeghiklmnoprstuvwx",
+        "800": "-Begilmnsty",
+        "mono": " >CEIJOPRSUVWabcilprtuv"
+      }
+    },
+    {
+      "file": "12-project-4.svg",
+      "width": 630,
+      "height": 300,
+      "text": [
+        {
+          "text": "Public",
+          "x": 533.61,
+          "y": 48,
+          "width": 40.79,
+          "size": 11
+        },
+        {
+          "text": "job-finder",
+          "x": 33,
+          "y": 105,
+          "width": 152.71,
+          "size": 31
+        },
+        {
+          "text": "Search 13 job sources from desktop, web and CLI, with role",
+          "x": 33,
+          "y": 153,
+          "width": 526.7,
+          "size": 19
+        },
+        {
+          "text": "matching and verified Excel exports.",
+          "x": 33,
+          "y": 180,
+          "width": 327.33,
+          "size": 19
+        },
+        {
+          "text": "Python",
+          "x": 49,
+          "y": 242,
+          "width": 44.5,
+          "size": 12
+        },
+        {
+          "text": "VIEW SOURCE >",
+          "x": 503.63,
+          "y": 271,
+          "width": 88.37,
+          "size": 11
+        }
+      ],
+      "fonts": {
+        "500": " ,.13CEILSabcdefghijklmnoprstuvwx",
+        "800": "-bdefijnor",
+        "mono": " >CEIOPRSUVWbchilnotuy"
+      }
+    },
+    {
+      "file": "13-link-1.svg",
+      "width": 172,
+      "height": 84,
+      "text": [
+        {
+          "text": "GitHub",
+          "x": 53,
+          "y": 44,
+          "width": 40.79,
+          "size": 11
+        }
+      ],
+      "fonts": {
+        "mono": "GHbitu"
+      }
+    },
+    {
+      "file": "13-link-2.svg",
+      "width": 172,
+      "height": 84,
+      "text": [
+        {
+          "text": "Email",
+          "x": 53,
+          "y": 44,
+          "width": 33.99,
+          "size": 11
+        }
+      ],
+      "fonts": {
+        "mono": "Eailm"
+      }
+    },
+    {
+      "file": "13-link-3.svg",
+      "width": 172,
+      "height": 84,
+      "text": [
+        {
+          "text": "LinkedIn",
+          "x": 53,
+          "y": 44,
+          "width": 54.38,
+          "size": 11
+        }
+      ],
+      "fonts": {
+        "mono": "ILdeikn"
+      }
+    },
+    {
+      "file": "13-link-4.svg",
+      "width": 172,
+      "height": 84,
+      "text": [
+        {
+          "text": "Projects",
+          "x": 53,
+          "y": 44,
+          "width": 54.38,
+          "size": 11
+        }
+      ],
+      "fonts": {
+        "mono": "Pcejorst"
+      }
+    },
+    {
+      "file": "13-link-5.svg",
+      "width": 172,
+      "height": 84,
+      "text": [
+        {
+          "text": "Stars",
+          "x": 53,
+          "y": 44,
+          "width": 33.99,
+          "size": 11
+        }
+      ],
+      "fonts": {
+        "mono": "Sarst"
+      }
+    },
+    {
+      "file": "13-link-6.svg",
+      "width": 172,
+      "height": 84,
+      "text": [
+        {
+          "text": "Activity",
+          "x": 53,
+          "y": 44,
+          "width": 54.38,
+          "size": 11
+        }
+      ],
+      "fonts": {
+        "mono": "Acitvy"
+      }
+    },
+    {
+      "file": "13-link-7.svg",
+      "width": 172,
+      "height": 84,
+      "text": [
+        {
+          "text": "Follow",
+          "x": 53,
+          "y": 44,
+          "width": 40.79,
+          "size": 11
+        }
+      ],
+      "fonts": {
+        "mono": "Flow"
+      }
+    },
+    {
+      "file": "14-footer.svg",
+      "width": 1280,
+      "height": 120,
+      "text": [
+        {
+          "text": "$",
+          "x": 40,
+          "y": 68,
+          "width": 12.98,
+          "size": 21
+        },
+        {
+          "text": "Thanks for stopping by \u2014 let's build something that scales.",
+          "x": 0,
+          "y": 0,
+          "width": 729.24,
+          "size": 20
+        }
+      ],
+      "fonts": {
+        "mono": " $'.Tabcdefghiklmnoprstuy\u2014"
+      }
+    }
+  ]
+}

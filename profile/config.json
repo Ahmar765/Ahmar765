@@ -1,0 +1,179 @@
+{
+  "username": "Ahmar765",
+  "name": "M Ahmar",
+  "role": "Full-stack developer",
+  "roles": [
+    "Full-stack developer",
+    "Mobile app developer",
+    "Backend builder",
+    "Practical problem solver"
+  ],
+  "learning": null,
+  "tools": [
+    [
+      "flutter",
+      "dart",
+      "react",
+      "javascript",
+      "typescript",
+      "html5",
+      "css3",
+      "tailwindcss",
+      "bootstrap",
+      "nextdotjs",
+      "vite",
+      "expo"
+    ],
+    [
+      "php",
+      "python",
+      "flask",
+      "fastapi",
+      "nodedotjs",
+      "express",
+      "laravel",
+      "mysql",
+      "postgresql",
+      "mongodb",
+      "firebase",
+      "redis"
+    ],
+    [
+      "git",
+      "github",
+      "docker",
+      "linux",
+      "ubuntu",
+      "vercel",
+      "netlify",
+      "postman",
+      "figma",
+      "android",
+      "nginx",
+      "sqlite"
+    ]
+  ],
+  "tool_labels": {
+    "javascript": "JavaScript",
+    "typescript": "TypeScript",
+    "nextdotjs": "Next.js",
+    "tailwindcss": "Tailwind",
+    "nodedotjs": "Node.js",
+    "postgresql": "PostgreSQL",
+    "geeksforgeeks": "GeeksforGeeks",
+    "react": "React",
+    "flutter": "Flutter",
+    "python": "Python",
+    "php": "PHP",
+    "dart": "Dart",
+    "html5": "HTML",
+    "css3": "CSS",
+    "bootstrap": "Bootstrap",
+    "vite": "Vite",
+    "expo": "Expo",
+    "flask": "Flask",
+    "fastapi": "FastAPI",
+    "express": "Express",
+    "laravel": "Laravel",
+    "mysql": "MySQL",
+    "mongodb": "MongoDB",
+    "firebase": "Firebase",
+    "redis": "Redis",
+    "git": "Git",
+    "github": "GitHub",
+    "docker": "Docker",
+    "linux": "Linux",
+    "ubuntu": "Ubuntu",
+    "vercel": "Vercel",
+    "netlify": "Netlify",
+    "postman": "Postman",
+    "figma": "Figma",
+    "android": "Android",
+    "nginx": "NGINX",
+    "sqlite": "SQLite"
+  },
+  "projects": [
+    {
+      "name": "Reporting-System",
+      "description": "Cadence: team reporting, performance analytics and a sales CRM with Firebase deployment.",
+      "language": "TypeScript",
+      "url": "https://github.com/Ahmar765/Reporting-System",
+      "pushed_at": "2026-12-01T17:00:50Z",
+      "description_source": "https://github.com/Ahmar765/Reporting-System/blob/main/README.md",
+      "tech": [
+        "react",
+        "typescript",
+        "firebase",
+        "nodedotjs",
+        "sqlite"
+      ]
+    },
+    {
+      "name": "opportunity-radar",
+      "description": "Business discovery and spreadsheet verification",
+      "language": "Python",
+      "url": "https://github.com/Ahmar765/opportunity-radar",
+      "pushed_at": "2026-12-01T14:34:23Z",
+      "tech": [
+        "python"
+      ]
+    },
+    {
+      "name": "Billing-system",
+      "description": "Almaxi: desktop sales, invoicing and receipt printing, built with Electron and local JSON storage.",
+      "language": "JavaScript",
+      "url": "https://github.com/Ahmar765/Billing-system",
+      "pushed_at": "2026-12-01T14:14:03Z",
+      "tech": [
+        "javascript"
+      ]
+    },
+    {
+      "name": "job-finder",
+      "description": "Search 13 job sources from desktop, web and CLI, with role matching and verified Excel exports.",
+      "language": "Python",
+      "url": "https://github.com/Ahmar765/job-finder",
+      "pushed_at": "2026-12-01T12:17:18Z",
+      "tech": [
+        "python"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/Ahmar765"
+    },
+    {
+      "label": "Email",
+      "icon": "gmail",
+      "url": "mailto:ahmersohail4567@gmail.com"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/m-ahmarr/"
+    },
+    {
+      "label": "Projects",
+      "icon": "github",
+      "url": "https://github.com/Ahmar765?tab=repositories"
+    },
+    {
+      "label": "Stars",
+      "icon": "github",
+      "url": "https://github.com/Ahmar765?tab=stars"
+    },
+    {
+      "label": "Activity",
+      "icon": "github",
+      "url": "https://github.com/Ahmar765?tab=overview"
+    },
+    {
+      "label": "Follow",
+      "icon": "github",
+      "url": "https://github.com/Ahmar765?tab=followers"
+    }
+  ]
+}

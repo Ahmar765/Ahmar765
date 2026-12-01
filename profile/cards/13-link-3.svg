@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="84" viewBox="0 0 172 84" role="img" aria-labelledby="title desc"><title id="title">LinkedIn</title><desc id="desc">LinkedIn.  Reduced motion shows the completed scene.</desc><defs>
+<linearGradient id="ring"><stop stop-color="#FF8A3D"/><stop offset=".5" stop-color="#FFD45C"/><stop offset="1" stop-color="#8FD694"/></linearGradient>
+<linearGradient id="gold"><stop stop-color="#6F491C"/><stop offset=".18" stop-color="#C7973C"/><stop offset=".42" stop-color="#FFF0AA"/><stop offset=".65" stop-color="#D6A342"/><stop offset=".83" stop-color="#FFE9A1"/><stop offset="1" stop-color="#936225"/></linearGradient>
+<linearGradient id="silver"><stop stop-color="#64676B"/><stop offset=".35" stop-color="#F3EEE6"/><stop offset=".65" stop-color="#96989D"/><stop offset="1" stop-color="#D9D7D0"/></linearGradient>
+<linearGradient id="bronze"><stop stop-color="#67442E"/><stop offset=".35" stop-color="#E8B08A"/><stop offset=".65" stop-color="#A37050"/><stop offset="1" stop-color="#DDA17B"/></linearGradient>
+<radialGradient id="ball" cx="30%" cy="22%" r="78%"><stop stop-color="#FFFFFF"/><stop offset=".5" stop-color="#EEE7DD"/><stop offset=".82" stop-color="#C8BEAF"/><stop offset="1" stop-color="#8E8375"/></radialGradient>
+<linearGradient id="wall" x2="0" y2="1"><stop stop-color="#FF8A3D"/><stop offset="1" stop-color="#713B22"/></linearGradient>
+<linearGradient id="shine"><stop stop-color="#FFFFFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".16"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></linearGradient>
+<filter id="shadow" x="-60%" y="-60%" width="220%" height="240%"><feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#000000" flood-opacity=".35"/></filter>
+<filter id="glow" x="-30%" y="-200%" width="160%" height="500%"><feDropShadow dx="0" dy="0" stdDeviation="3" flood-color="#FF8A3D" flood-opacity=".8"/></filter>
+<clipPath id="card-clip"><rect x="1" y="1" width="170" height="82" fill="white" rx="18"/></clipPath></defs><style>@font-face{font-family:"Fragment Mono";font-weight:400;font-style:normal;src:url(data:font/woff;base64,d09GRgABAAAAAAWkAA4AAAAABsAAAQABAAAAAAAAAAAAAAAAAAAAAAAAAABHREVGAAAFQAAAABYAAAAWABEACEdQT1MAAAVYAAAAIAAAACBEdkx1R1NVQgAABXgAAAAqAAAAKrj6uPRPUy8yAAABtAAAAFUAAABgYR5r/mNtYXAAAAIgAAAARgAAAFwBUwGgZ2FzcAAABTgAAAAIAAAACAAAABBnbHlmAAACfAAAAZ4AAAG8BNfDAmhlYWQAAAFEAAAANgAAADYgo7J8aGhlYQAAAXwAAAAgAAAAJAY7AZdobXR4AAACDAAAABIAAAASA+ABqGxvY2EAAAJoAAAAEgAAABIB7gFpbWF4cAAAAZwAAAAYAAAAIAALACJuYW1lAAAEHAAAAQQAAAIsMNZHLnBvc3QAAAUgAAAAGAAAACD/nwAzAAEAAAABAtHkWq9qXw889QAPA+gAAAAA33617wAAAADffrYSAD7/7gJFAtkAAAAGAAIAAAAAAAB4nGNgZGBg3vafjYGBKYvBjkGVyZWBkQEVMAIATcMC2HicY2BkYGDgYFBkYGIAARAPBQAABI8ALnicY2BhymKcwMDKwMDUxRTBwMDgDaEZ4xiMGK0YGJi4WTmZmZiYmFgYGBgYGZBAuKsnA8MBBk+GPOZt/9kYGJg3MnLC1DDxMO1mYGBQYOAAANoICeEAAAACagBYAHIAfAA+AEsAYQCJAGUAAHicTctBCkBQGADhjydZWTkU5RgspNxHlFvI7X71SpnNNItBiYROUmRXerQapdpgNFustghyT1/HE3dcccYRe75/vGJ2EucAAAAAAAAAFQAlAFgAiQCjALsA3gAAeJxN0M9OE1EcxfFzfw1TjZBwU28NKrbTq5eFVNve3gH/BCZaxEzbsS2JYFoWQGsNuCImLmxYEBM1LoW41hdwQ+JiQuJrTHDDC7B30cFM48IXON+TDxh2AfaHAlwCtNFcGltIrsXuwQH7cHjoU8b3h6c+wDAASFGAMSCluS3swTqrR88pGH5tAYSF8zNKUYhJZAEWT1kyp5QpO44uXZnJWZa4nE7rkuOYslLs14q3+Kr+sljqeTvOl2JFZh87xp2+4VI4nPE61f1G7Z3XTJj2PdOZf9AumPX7caV6fkY36ToEpoFb1n+JdFrY8f5cImcl7bJSNDXxtvNs2zx8/bTZL0Z7VKv1c5+feBZT0v3e2lweNNb2lmof2/Ven+U7j2aXb8eFDYAuUIAEJgBmtEhyLeyRDRvvXvwWvTg6otVutxrNVyrsfSW2+QTQEoUjRck1n9PJlEwkT1qt0+3j31s/GxRGaydB9INdHVn2ALLoGgSguRb/7nPJy0rGULxXzzQX7lTzK+7sXTdL46sFJ7NYjN6wHVMq+PkoxF+962VWAAB4nHXQzS5DURTF8d/1GRMPYHSGJdpqQwgmIiQGEhEhMSuu9or2ytUSr+RJ+hyewCOIk0NCmez8k73W3mtvzLs0LZtZwJjEmSXjxFMWvSWetus98YyVbDXxrLPsPPGcWvZqX+nBi0qhq2coaFvT1hac6ckFhyodXX25gaG6Y6WBUnCiUrqTu47uPSNDPaXKo6AWpw49eLStqamriIqRKw3XSn1Nz3JFqp+9jkFM9EVNtxMp+inF8kTC8J3wVK5r5F5HpaVhTUvLjgsHjuxMeL+c9V/e/3eEX8pzeby+iP3wY2uI37jViX8q9RRpWs1TVG5pWNewqW7DjQ1Xf1z4T8oP71BZJHicY2BmAIP/cxiMGBgYGCE8BAAAKpQB0gABAAH//wAPAAEAAAAMAAAAAAAAAAIAAQABAAcAAQAAAAEAAAAKABwAHgABREZMVAAIAAQAAAAA//8AAAAAAAAAAQAAAAoAJgAoAAJERkxUAA5sYXRuABgABAAAAAD//wAAAAAAAAAAAAAAAA==) format("woff");}
+
+text{font-kerning:none;font-variant-ligatures:none;font-feature-settings:"kern" 0,"liga" 0}
+.still{display:none}.motion .spin{animation:spin 22s linear infinite;transform-box:fill-box;transform-origin:center}
+.motion .float{animation:float 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.motion .grow{animation:grow 8s cubic-bezier(.2,.7,.2,1) infinite;transform-box:fill-box;transform-origin:center bottom}
+.motion .pop{animation:pop 8s ease infinite;transform-box:fill-box;transform-origin:center}
+.motion .shine{animation:shine 6s ease-in-out infinite}
+.motion .flip{animation:flip 6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.motion .pulse{animation:pulse 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.motion .tile{animation:tile 14s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.motion .photo{animation:photo 14s ease infinite}
+.motion .scan{animation:scan 14s ease-in-out infinite}
+.motion .message{animation:message 22s ease-in-out infinite;animation-delay:var(--delay)}
+.motion .typing{animation:typing 22s linear infinite;animation-delay:var(--delay)}
+.motion .dot{animation:dot .7s ease-in-out infinite;animation-delay:var(--bounce)}
+.motion .cell{animation:clear 16s linear infinite;transform-box:fill-box;transform-origin:center}
+.motion .turntable{animation:metal 8s ease-in-out infinite}
+.motion .role{animation:role 16s steps(1) infinite,typeclip 4s steps(28) infinite;animation-delay:var(--delay),0s}
+.motion .typewipe{animation:typewipe 4s steps(28) infinite}
+.motion .footer-type{animation:typeclip 12s steps(68) infinite}
+.motion .cursor{animation:blink .8s steps(1) infinite}
+.motion .drop{animation:drop 8s ease infinite;animation-delay:var(--delay);transform-box:fill-box;transform-origin:center}
+.motion .badge{animation:badge 12s ease infinite;animation-delay:var(--delay);animation-fill-mode:backwards;transform-box:fill-box;transform-origin:center}
+.motion .lift{animation:lift 8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{50%{transform:translateY(-7px)}}
+@keyframes grow{0%,6%{transform:scaleY(.02)}20%,90%,100%{transform:scaleY(1)}}
+@keyframes pop{0%,12%{opacity:0;transform:translateY(12px)}24%,100%{opacity:1;transform:translateY(0)}}
+@keyframes shine{0%,25%{transform:translateX(-1400px)}70%,100%{transform:translateX(1400px)}}
+@keyframes flip{0%,65%,100%{transform:scaleX(1)}78%{transform:scaleX(.07)}90%{transform:scaleX(1)}}
+@keyframes pulse{50%{opacity:.55;transform:scale(.94)}}
+@keyframes tile{0%,4%{opacity:0;transform:translate(var(--dx),var(--dy)) rotate(var(--r))}20%,64%{opacity:1;transform:translate(0,0) rotate(0)}72%{opacity:0;transform:translate(0,0)}84%,100%{opacity:0;transform:translate(var(--dx),var(--dy)) rotate(var(--r))}}
+@keyframes photo{0%,23%{opacity:0}31%,65%{opacity:1}76%,100%{opacity:0}}
+@keyframes scan{0%,38%{transform:translateY(-280px);opacity:0}42%{opacity:.6}58%{transform:translateY(280px);opacity:0}100%{opacity:0}}
+@keyframes message{0%,5%{opacity:0;transform:translateY(6px)}7%,84%{opacity:1;transform:translateY(0)}90%,100%{opacity:0}}
+@keyframes typing{0%,4%{opacity:1}5%,100%{opacity:0}}
+@keyframes dot{50%{transform:translateY(-4px)}}
+@keyframes tetris{0%,1%{opacity:0;transform:translateY(-200px)}3%{opacity:1;transform:translateY(5px)}4%,67%{opacity:1;transform:translateY(0) scale(1)}70%{opacity:1;transform:scale(1.25)}74%,100%{opacity:0;transform:scale(.1)}}
+@keyframes clear{0%,76%{opacity:1;transform:scale(1)}80%{opacity:1;transform:scale(1.25)}88%,100%{opacity:0;transform:scale(.1)}}
+@keyframes metal{0%,100%{transform:translateX(-18px)}50%{transform:translateX(18px)}}
+@keyframes role{0%,24.99%{opacity:1}25%,100%{opacity:0}}
+@keyframes typewipe{0%{transform:scaleX(0)}70%,90%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes typeclip{0%{clip-path:inset(0 100% 0 0)}70%,90%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 100% 0 0)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes drop{0%,5%{opacity:0;transform:translateY(-65px)}22%,100%{opacity:1;transform:translateY(0)}}
+@keyframes lift{45%,70%{transform:translateY(-14px)}0%,25%,100%{transform:translateY(0)}}
+@keyframes badge{0%,5%{opacity:0;transform:translateY(-35px) rotate(-50deg) scale(.8)}22%,100%{opacity:1;transform:translateY(0) rotate(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){.motion{display:none}.still{display:inline}*{animation:none!important;transition:none!important}}
+</style><rect x="0.5" y="0.5" width="171" height="83" fill="#0F1012" rx="18" stroke="#26292E"/><g clip-path="url(#card-clip)"><g class="motion"><g transform="translate(18 26) scale(1.0416666666666667)"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" fill="#F3EEE6"/></g><text x="53" y="44" fill="#F3EEE6" font-size="11" font-family="Fragment Mono" font-weight="400" text-anchor="start">LinkedIn</text><path d="M18 65H154" fill="none" stroke="#FF8A3D" stroke-width="2" filter="url(#glow)" class="pulse"/></g><g class="still"><g xmlns="http://www.w3.org/2000/svg" transform="translate(18 26) scale(1.0416666666666667)"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" fill="#F3EEE6" /></g><text xmlns="http://www.w3.org/2000/svg" x="53" y="44" fill="#F3EEE6" font-size="11" font-family="Fragment Mono" font-weight="400" text-anchor="start">LinkedIn</text><path xmlns="http://www.w3.org/2000/svg" d="M18 65H154" fill="none" stroke="#FF8A3D" stroke-width="2" filter="url(#glow)" class="pulse" /></g></g></svg>

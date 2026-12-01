@@ -1,0 +1,20 @@
+{
+  "result": "PASS",
+  "cards": 26,
+  "python_checks": 10,
+  "python_3_12_syntax": "PASS",
+  "browser": "headless Chrome",
+  "views": [
+    "animated",
+    "reduced motion",
+    "SVG through img",
+    "STATIC=1"
+  ],
+  "text_overlaps": 0,
+  "text_outside_card": 0,
+  "max_font_width_error_px": 0.01999999999998181,
+  "image_sandbox_matches": true,
+  "image_sandbox_max_channel_delta": 1,
+  "data_note": "Included statistics and achievements are explicitly labelled samples. Workflow fetches live GitHub data.",
+  "graphql_live_network_test": "Not run: no GITHUB_TOKEN in this session. Pagination and byte aggregation tested with fixtures."
+}

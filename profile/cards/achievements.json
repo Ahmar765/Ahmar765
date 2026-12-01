@@ -1,0 +1,29 @@
+{
+  "source": "sample",
+  "badges": [
+    {
+      "name": "Pull Shark",
+      "tier": 2
+    },
+    {
+      "name": "Quickdraw",
+      "tier": 1
+    },
+    {
+      "name": "YOLO",
+      "tier": 1
+    },
+    {
+      "name": "Pair Extraordinaire",
+      "tier": 3
+    },
+    {
+      "name": "Starstruck",
+      "tier": 1
+    },
+    {
+      "name": "Galaxy Brain",
+      "tier": 2
+    }
+  ]
+}
