@@ -784,16 +784,6 @@ def achievements(data):
     return c
 
 
-def platform(index,slug,label,color):
-    c=Card(f'11-coding-{index}',f'{label} · coding profile not connected',265,630,color)
-    c.add(group(logo(slug,429,26,178,color=BG),opacity='.08',**{'class':'float'}),
-          logo(slug,33,31,30,color=BG),c.text(80,56,label,26,BG,'800'),
-          c.text(33,127,'Not connected',36,BG,'800'),c.text(33,165,'No account or counts supplied.',15,'#3D342D'),
-          rect(33,198,555,6,BG,3,opacity='.15'),c.text(33,238,'READY WHEN YOU ARE',11,BG,'mono'),
-          rect(-100,0,100,265,'url(#shine)',**{'class':'shine motion-only'}))
-    return c
-
-
 def project(index,repo,color):
     c=Card(f'12-project-{index}',repo['name'],300,630,color)
     name=repo['name']; lang=repo.get('primaryLanguage') or {'name':repo.get('language') or 'Source'}
@@ -836,9 +826,6 @@ def write_readme(data):
            img('04-stats','GitHub stats · sample values are explicitly labelled','49%'),img('05-languages','Most used languages by repository bytes','49%'),'']
     for name,alt in [('06-streak','Contribution totals and current and longest streaks'),('07-tetris','Contribution Tetris calendar'),('08-activity','Daily contribution activity for the last 60 days'),('09-trophies','Local milestone trophy cabinet'),('10-achievements','GitHub achievements; sample badges are labelled')]:
         lines.extend([img(name,alt),''])
-    for i,label in enumerate(['LeetCode','CodeChef','GeeksforGeeks','HackerRank'],1):
-        lines.append(img(f'11-coding-{i}',f'{label}: not connected','49%'))
-        if i%2==0: lines.append('')
     for i,repo in enumerate(data['projects'][:4],1):
         url=repo.get('url') or f'https://github.com/{USER}/{repo["name"]}'
         lines.append(f'<a href="{escape(url,quote=True)}">{img(f"12-project-{i}",repo["name"],"49%")}</a>')
@@ -863,7 +850,6 @@ def main():
     awards=fetch_achievements()
     fetch_avatar_cached=fetch_avatar()
     cards=[header(data,fetch_avatar_cached),about(),tech(),stats(data),donut(data),streak(data),tetris(data),ribbon(data),trophies(data),achievements(awards)]
-    cards += [platform(i,s,l,ACCENTS[i-1]) for i,(s,l) in enumerate([('leetcode','LeetCode'),('codechef','CodeChef'),('geeksforgeeks','GeeksforGeeks'),('hackerrank','HackerRank')],1)]
     cards += [project(i,r,ACCENTS[i-1]) for i,r in enumerate(data['projects'][:4],1)]
     cards += [button(i,l['icon'],l['label']) for i,l in enumerate(CFG['links'],1)]
     cards += [footer()]

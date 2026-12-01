@@ -22,12 +22,6 @@
 
 <img src="./profile/cards/10-achievements.svg" width="100%" alt="GitHub achievements; sample badges are labelled" />
 
-<img src="./profile/cards/11-coding-1.svg" width="49%" alt="LeetCode: not connected" />
-<img src="./profile/cards/11-coding-2.svg" width="49%" alt="CodeChef: not connected" />
-
-<img src="./profile/cards/11-coding-3.svg" width="49%" alt="GeeksforGeeks: not connected" />
-<img src="./profile/cards/11-coding-4.svg" width="49%" alt="HackerRank: not connected" />
-
 <a href="https://github.com/Ahmar765/Reporting-System"><img src="./profile/cards/12-project-1.svg" width="49%" alt="Reporting-System" /></a>
 <a href="https://github.com/Ahmar765/opportunity-radar"><img src="./profile/cards/12-project-2.svg" width="49%" alt="opportunity-radar" /></a>
 

@@ -60,8 +60,8 @@ class ArtifactTests(unittest.TestCase):
     def setUpClass(cls):
         cls.manifest=json.loads((r.HERE/'cards/manifest.json').read_text())
 
-    def test_all_26_artifacts_have_only_self_contained_image_dependencies(self):
-        self.assertEqual(len(self.manifest['cards']),26)
+    def test_all_22_artifacts_have_only_self_contained_image_dependencies(self):
+        self.assertEqual(len(self.manifest['cards']),22)
         for item in self.manifest['cards']:
             with self.subTest(card=item['file']):
                 svg=ET.parse(r.HERE/'cards'/item['file']).getroot()
@@ -123,7 +123,7 @@ class ArtifactTests(unittest.TestCase):
         import re
         readme=(r.ROOT/'README.md').read_text(encoding='utf-8')
         references=re.findall(r'src="\./(profile/cards/[^"]+)"',readme)
-        self.assertEqual(len(references),26)
+        self.assertEqual(len(references),22)
         self.assertTrue(all((r.ROOT/name).exists() for name in references))
         self.assertNotIn('&color=',readme)
 

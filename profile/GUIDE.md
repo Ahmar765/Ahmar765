@@ -29,7 +29,7 @@ Edit `profile/config.json`, then rerun the script and commit `README.md`, the co
 
 The four selected recent repositories are **Reporting-System**, **opportunity-radar**, **Billing-system** and **job-finder**. Reporting-System has no API description, so its concise summary comes from its public README. The configured projects stay fixed so the card and README link always point at the same repository; the daily API refresh updates matching project metadata. Choose new projects in the config and rerender README when you want to rotate them.
 
-Your email is `ahmersohail4567@gmail.com`; LinkedIn is `https://www.linkedin.com/in/m-ahmarr/`. The other five buttons lead to GitHub destinations. Coding-platform cards say **Not connected**; no accounts or competitive-programming counts were invented. If you later add those accounts, extend the configuration and the `platform()` renderer together.
+Your email is `ahmersohail4567@gmail.com`; LinkedIn is `https://www.linkedin.com/in/m-ahmarr/`. The other five buttons lead to GitHub destinations. Competitive-programming cards are omitted at your request.
 
 ## Data definitions
 
@@ -57,7 +57,7 @@ npx playwright install chromium
 node profile/verify.cjs
 ```
 
-`verify.cjs` opens **all 26 SVGs in headless Chromium**, checks text bounds and overlap, compares browser widths to source-font measurements, captures reduced-motion and animated views, and loads every SVG through an `<img>` data URI. It also checks all static cards if `build/profile-static/` exists. `CHROME_PATH` selects an installed Chrome, and `PLAYWRIGHT_MODULE` optionally points to an installed Playwright module. QA screenshots and the JSON report are written to `build/profile-qa/`.
+`verify.cjs` opens **all 22 SVGs in headless Chromium**, checks text bounds and overlap, compares browser widths to source-font measurements, captures reduced-motion and animated views, and loads every SVG through an `<img>` data URI. It also checks all static cards if `build/profile-static/` exists. `CHROME_PATH` selects an installed Chrome, and `PLAYWRIGHT_MODULE` optionally points to an installed Playwright module. QA screenshots and the JSON report are written to `build/profile-qa/`.
 
 The Python checks cover GraphQL pagination and language aggregation, streak boundaries, achievement tier parsing, XML escaping, exact subset character maps, SMIL timeline consistency, self-contained image dependencies and README file references. Browser rendering is verified locally; GitHub's image cache and playback timing remain controlled by GitHub.
 
