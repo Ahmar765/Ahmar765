@@ -14,7 +14,7 @@
           "size": 12
         },
         {
-          "text": "SAMPLE DATA \u00b7 2026-12-02",
+          "text": "LIVE GITHUB \u00b7 2026-12-01",
           "x": 1076.85,
           "y": 42,
           "width": 163.15,
@@ -112,10 +112,10 @@
           "size": 17
         },
         {
-          "text": "12",
+          "text": "2",
           "x": 483,
           "y": 459,
-          "width": 34.05,
+          "width": 21.45,
           "size": 35
         },
         {
@@ -126,10 +126,10 @@
           "size": 10
         },
         {
-          "text": "42",
+          "text": "0",
           "x": 667,
           "y": 459,
-          "width": 43.78,
+          "width": 23.45,
           "size": 35
         },
         {
@@ -154,10 +154,10 @@
           "size": 10
         },
         {
-          "text": "1,021",
+          "text": "360",
           "x": 1035,
           "y": 459,
-          "width": 77.52,
+          "width": 68.0,
           "size": 35
         },
         {
@@ -175,17 +175,17 @@
           "size": 11
         },
         {
-          "text": "Saved GitHub avatar",
-          "x": 1110.84,
+          "text": "GitHub avatar",
+          "x": 1151.63,
           "y": 547,
-          "width": 129.16,
+          "width": 88.37,
           "size": 11
         }
       ],
       "fonts": {
         "500": " &,-FHLMNPRabcdefghijklmnoprstuvwy\u00b7",
-        "800": " ,01246AMahmr",
-        "mono": " $-/0126ABCDEFGHIKLMNOPRSTUWYabcdeghiklmnoprstuvw~\u00b7"
+        "800": " 01236AMahmr",
+        "mono": " $-/0126ABCDEFGHIKLMNOPRSTUVWYabcdeghiklmnoprstuvw~\u00b7"
       }
     },
     {
@@ -638,7 +638,7 @@
           "size": 34
         },
         {
-          "text": "SAMPLE DATA \u00b7 2026-12-02",
+          "text": "LIVE GITHUB \u00b7 2026-12-01",
           "x": 430.85,
           "y": 42,
           "width": 163.15,
@@ -652,10 +652,10 @@
           "size": 10
         },
         {
-          "text": "728",
-          "x": 59.2,
+          "text": "110",
+          "x": 63.11,
           "y": 155.0,
-          "width": 33.59,
+          "width": 25.78,
           "size": 19
         },
         {
@@ -666,10 +666,10 @@
           "size": 12
         },
         {
-          "text": "34",
-          "x": 141.31,
-          "y": 213.96069824257387,
-          "width": 23.37,
+          "text": "0",
+          "x": 146.68,
+          "y": 283.0,
+          "width": 12.64,
           "size": 19
         },
         {
@@ -680,10 +680,10 @@
           "size": 12
         },
         {
-          "text": "19",
-          "x": 220.52,
-          "y": 224.82756207230204,
-          "width": 18.96,
+          "text": "0",
+          "x": 223.68,
+          "y": 283.0,
+          "width": 12.64,
           "size": 19
         },
         {
@@ -694,10 +694,10 @@
           "size": 12
         },
         {
-          "text": "42",
-          "x": 295.34,
-          "y": 209.96337313071615,
-          "width": 23.31,
+          "text": "0",
+          "x": 300.68,
+          "y": 283.0,
+          "width": 12.64,
           "size": 19
         },
         {
@@ -708,10 +708,10 @@
           "size": 12
         },
         {
-          "text": "A-",
-          "x": 470.51,
+          "text": "B",
+          "x": 478.47,
           "y": 253,
-          "width": 44.98,
+          "width": 29.06,
           "size": 42
         },
         {
@@ -722,10 +722,10 @@
           "size": 11
         },
         {
-          "text": "9 repositories contributed to",
+          "text": "1 repositories contributed to",
           "x": 40,
           "y": 417,
-          "width": 205.78,
+          "width": 200.98,
           "size": 15
         },
         {
@@ -737,10 +737,10 @@
         }
       ],
       "fonts": {
-        "500": " 9bcdeinoprstu",
-        "700": "1234789",
-        "800": " ,-.AWbeikmnorsu",
-        "mono": " ,-./01246:ABCDEGHIKLMNOPRSTUabcdehiklmnorstuw\u00b7"
+        "500": " 1bcdeinoprstu",
+        "700": "01",
+        "800": " ,.BWbeikmnorsu",
+        "mono": " ,-./01246:ABCEGHIKLMNOPRSTUVabcdehiklmnorstuw\u00b7"
       }
     },
     {
@@ -763,49 +763,49 @@
           "size": 34
         },
         {
-          "text": "SAMPLE DATA \u00b7 2026-12-02",
+          "text": "LIVE GITHUB \u00b7 2026-12-01",
           "x": 430.85,
           "y": 42,
           "width": 163.15,
           "size": 11
         },
         {
-          "text": "Python",
-          "x": 178.56,
+          "text": "JavaScript",
+          "x": 161.69,
           "y": 241,
-          "width": 74.89,
+          "width": 108.61,
           "size": 21
         },
         {
-          "text": "39% OF BYTES",
+          "text": "65% OF BYTES",
           "x": 178.92,
           "y": 262,
           "width": 74.16,
           "size": 10
         },
         {
-          "text": "Python",
+          "text": "JavaScript",
           "x": 423,
           "y": 173,
-          "width": 52.74,
+          "width": 76.19,
           "size": 15
         },
         {
-          "text": "39.0%",
+          "text": "64.9%",
           "x": 552.92,
           "y": 173,
           "width": 37.08,
           "size": 12
         },
         {
-          "text": "JavaScript",
+          "text": "PHP",
           "x": 423,
           "y": 211,
-          "width": 76.19,
+          "width": 30.23,
           "size": 15
         },
         {
-          "text": "26.0%",
+          "text": "12.5%",
           "x": 552.92,
           "y": 211,
           "width": 37.08,
@@ -819,37 +819,51 @@
           "size": 15
         },
         {
-          "text": "20.0%",
+          "text": "11.4%",
           "x": 552.92,
           "y": 249,
           "width": 37.08,
           "size": 12
         },
         {
-          "text": "Dart",
+          "text": "CSS",
           "x": 423,
           "y": 287,
-          "width": 31.74,
+          "width": 29.76,
           "size": 15
         },
         {
-          "text": "10.0%",
-          "x": 552.92,
+          "text": "6.4%",
+          "x": 560.34,
           "y": 287,
-          "width": 37.08,
+          "width": 29.66,
           "size": 12
         },
         {
-          "text": "PHP",
+          "text": "Python",
           "x": 423,
           "y": 325,
-          "width": 30.23,
+          "width": 52.74,
           "size": 15
         },
         {
-          "text": "5.0%",
+          "text": "2.6%",
           "x": 560.34,
           "y": 325,
+          "width": 29.66,
+          "size": 12
+        },
+        {
+          "text": "Other",
+          "x": 423,
+          "y": 363,
+          "width": 41.48,
+          "size": 15
+        },
+        {
+          "text": "2.3%",
+          "x": 560.34,
+          "y": 363,
           "width": 29.66,
           "size": 12
         },
@@ -870,9 +884,9 @@
       ],
       "fonts": {
         "500": " Obcdefiklnoprstuwx\u00b7",
-        "700": "DHJPSTacehinoprtvy",
-        "800": " ,.LPabeghnostuy",
-        "mono": " %,-./01234569ABDEFGHILMNOPSTUYcefilnoprsty\u00b7"
+        "700": "CHJOPSTacehinoprtvy",
+        "800": " ,.JLSabceginprstuvy",
+        "mono": " %,-./01234569ABEFGHILNOSTUVYcefilnoprsty\u00b7"
       }
     },
     {
@@ -895,17 +909,17 @@
           "size": 34
         },
         {
-          "text": "SAMPLE DATA \u00b7 2026-12-02",
+          "text": "LIVE GITHUB \u00b7 2026-12-01",
           "x": 1080.85,
           "y": 42,
           "width": 163.15,
           "size": 11
         },
         {
-          "text": "1,021",
-          "x": 160.19,
+          "text": "360",
+          "x": 167.54,
           "y": 215,
-          "width": 119.61,
+          "width": 104.92,
           "size": 54
         },
         {
@@ -916,10 +930,10 @@
           "size": 12
         },
         {
-          "text": "1",
-          "x": 630.28,
+          "text": "2",
+          "x": 623.45,
           "y": 215,
-          "width": 19.44,
+          "width": 33.1,
           "size": 54
         },
         {
@@ -930,10 +944,10 @@
           "size": 12
         },
         {
-          "text": "12",
-          "x": 1038.73,
+          "text": "5",
+          "x": 1048.39,
           "y": 215,
-          "width": 52.54,
+          "width": 33.21,
           "size": 54
         },
         {
@@ -944,21 +958,21 @@
           "size": 12
         },
         {
-          "text": "2025-12-03 \u2014 2026-12-02",
+          "text": "2025-11-30 \u2014 2026-12-01",
           "x": 141.82,
           "y": 282,
           "width": 156.35,
           "size": 11
         },
         {
-          "text": "02 Dec 2026 \u2014 02 Dec 2026",
+          "text": "30 Nov 2026 \u2014 01 Dec 2026",
           "x": 562.75,
           "y": 282,
           "width": 154.5,
           "size": 10
         },
         {
-          "text": "03 Mar 2026 \u2014 14 Mar 2026",
+          "text": "17 Jul 2026 \u2014 21 Jul 2026",
           "x": 987.75,
           "y": 282,
           "width": 154.5,
@@ -966,8 +980,8 @@
         }
       ],
       "fonts": {
-        "800": " ,.012Ccdeimnopstuy",
-        "mono": " -/0123456ABCDEGIKLMNOPRSTUacer\u00b7\u2014"
+        "800": " .02356Ccdeimnopstuy",
+        "mono": " -/0123567ABCDEGHIJKLNORSTUVcelouv\u00b7\u2014"
       }
     },
     {
@@ -990,7 +1004,7 @@
           "size": 34
         },
         {
-          "text": "SAMPLE DATA \u00b7 2026-12-02",
+          "text": "LIVE GITHUB \u00b7 2026-12-01",
           "x": 1080.85,
           "y": 42,
           "width": 163.15,
@@ -1109,7 +1123,7 @@
           "size": 11
         },
         {
-          "text": "PEAK / 18 contributions \u00b7 10 Dec 2025",
+          "text": "PEAK / 30 contributions \u00b7 13 May 2026",
           "x": 96,
           "y": 371,
           "width": 274.39,
@@ -1139,7 +1153,7 @@
       ],
       "fonts": {
         "800": " .AOabceiklmnorty",
-        "mono": " -/012568ABCDEFIJKLMNOPRSTUWabcdefghilnoprstuvy\u00b7"
+        "mono": " -/01236ABCDEFGHIJKLMNOPRSTUVWabcdefghilnoprstuvy\u00b7"
       }
     },
     {
@@ -1162,28 +1176,28 @@
           "size": 34
         },
         {
-          "text": "SAMPLE DATA \u00b7 2026-12-02",
+          "text": "LIVE GITHUB \u00b7 2026-12-01",
           "x": 1080.85,
           "y": 42,
           "width": 163.15,
           "size": 11
         },
         {
-          "text": "PEAK / 18 contribs",
-          "x": 84,
+          "text": "PEAK / 29 contribs",
+          "x": 230,
           "y": 125.0,
           "width": 122.36,
           "size": 11
         },
         {
-          "text": "2026-10-04",
+          "text": "2026-10-03",
           "x": 72,
           "y": 399,
           "width": 67.98,
           "size": 11
         },
         {
-          "text": "2026-12-02",
+          "text": "2026-12-01",
           "x": 1142.02,
           "y": 399,
           "width": 67.98,
@@ -1199,7 +1213,7 @@
       ],
       "fonts": {
         "800": " .Taefghinopsuw",
-        "mono": " -/0124678ACDEIKLMPSTVYabceghijlmnoprstuy\u00b7"
+        "mono": " -/0123679ABCDEGHIKLPSTUVYabceghijlmnoprstuy\u00b7"
       }
     },
     {
@@ -1222,14 +1236,14 @@
           "size": 34
         },
         {
-          "text": "SAMPLE DATA \u00b7 2026-12-02",
+          "text": "LIVE GITHUB \u00b7 2026-12-01",
           "x": 1080.85,
           "y": 42,
           "width": 163.15,
           "size": 11
         },
         {
-          "text": "SILVER",
+          "text": "BRONZE",
           "x": 102.31,
           "y": 202,
           "width": 33.37,
@@ -1243,17 +1257,17 @@
           "size": 17
         },
         {
-          "text": "728 / 2,000",
-          "x": 81.61,
+          "text": "110 / 500",
+          "x": 88.41,
           "y": 371,
-          "width": 74.78,
+          "width": 61.18,
           "size": 11
         },
         {
-          "text": "BRONZE",
-          "x": 276.31,
+          "text": "START",
+          "x": 279.1,
           "y": 202,
-          "width": 33.37,
+          "width": 27.81,
           "size": 9
         },
         {
@@ -1264,17 +1278,17 @@
           "size": 17
         },
         {
-          "text": "42 / 50",
-          "x": 269.21,
+          "text": "0 / 10",
+          "x": 272.61,
           "y": 371,
-          "width": 47.59,
+          "width": 40.79,
           "size": 11
         },
         {
-          "text": "SILVER",
-          "x": 450.31,
+          "text": "START",
+          "x": 453.1,
           "y": 202,
-          "width": 33.37,
+          "width": 27.81,
           "size": 9
         },
         {
@@ -1285,10 +1299,10 @@
           "size": 17
         },
         {
-          "text": "34 / 100",
-          "x": 439.81,
+          "text": "0 / 5",
+          "x": 450.0,
           "y": 371,
-          "width": 54.38,
+          "width": 33.99,
           "size": 11
         },
         {
@@ -1313,10 +1327,10 @@
           "size": 11
         },
         {
-          "text": "BRONZE",
-          "x": 798.31,
+          "text": "START",
+          "x": 801.1,
           "y": 202,
-          "width": 33.37,
+          "width": 27.81,
           "size": 9
         },
         {
@@ -1327,17 +1341,17 @@
           "size": 17
         },
         {
-          "text": "12 / 25",
-          "x": 791.21,
+          "text": "2 / 5",
+          "x": 798.0,
           "y": 371,
-          "width": 47.59,
+          "width": 33.99,
           "size": 11
         },
         {
-          "text": "BRONZE",
-          "x": 972.31,
+          "text": "START",
+          "x": 975.1,
           "y": 202,
-          "width": 33.37,
+          "width": 27.81,
           "size": 9
         },
         {
@@ -1348,10 +1362,10 @@
           "size": 17
         },
         {
-          "text": "19 / 50",
-          "x": 965.21,
+          "text": "0 / 10",
+          "x": 968.61,
           "y": 371,
-          "width": 47.59,
+          "width": 40.79,
           "size": 11
         },
         {
@@ -1386,7 +1400,7 @@
       "fonts": {
         "700": "CFIPRSYaeilmoprstuw",
         "800": " .Maeghilnostw",
-        "mono": " ,-./0123456789;ABCDEHILMNOPRSTVYZaceghilmnorstuy\u00b7"
+        "mono": " -./0123568;ABCEGHILMNOPRSTUVYZaceghilmnorstuy\u00b7"
       }
     },
     {
@@ -1773,17 +1787,17 @@
           "size": 31
         },
         {
-          "text": "Almaxi: desktop sales, invoicing and receipt printing, built",
+          "text": "Almaxi Billing System is a desktop application for managing",
           "x": 33,
           "y": 153,
-          "width": 514.77,
+          "width": 538.1,
           "size": 19
         },
         {
-          "text": "with Electron and local JSON storage.",
+          "text": "sales and invoices. Built with Electron, it enables businesse\u2026",
           "x": 33,
           "y": 180,
-          "width": 334.99,
+          "width": 544.14,
           "size": 19
         },
         {
@@ -1802,7 +1816,7 @@
         }
       ],
       "fonts": {
-        "500": " ,.:AEJNOSabcdeghiklmnoprstuvwx",
+        "500": " ,.ABESabcdefghiklmnoprstuvwxy\u2026",
         "800": "-Begilmnsty",
         "mono": " >CEIJOPRSUVWabcilprtuv"
       }
@@ -1827,17 +1841,17 @@
           "size": 31
         },
         {
-          "text": "Search 13 job sources from desktop, web and CLI, with role",
+          "text": "Search 13 job sources with desktop, web, and CLI interfaces.",
           "x": 33,
           "y": 153,
-          "width": 526.7,
+          "width": 538.78,
           "size": 19
         },
         {
-          "text": "matching and verified Excel exports.",
+          "text": "Role matching, remote filters, source diagnostics, and\u2026",
           "x": 33,
           "y": 180,
-          "width": 327.33,
+          "width": 495.08,
           "size": 19
         },
         {
@@ -1856,7 +1870,7 @@
         }
       ],
       "fonts": {
-        "500": " ,.13CEILSabcdefghijklmnoprstuvwx",
+        "500": " ,.13CILRSabcdefghijklmnoprstuw\u2026",
         "800": "-bdefijnor",
         "mono": " >CEIOPRSUVWbchilnotuy"
       }
