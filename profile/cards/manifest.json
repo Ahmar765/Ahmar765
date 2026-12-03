@@ -14,7 +14,7 @@
           "size": 12
         },
         {
-          "text": "LIVE GITHUB \u00b7 2026-12-01",
+          "text": "LIVE GITHUB \u00b7 2026-12-03",
           "x": 1076.85,
           "y": 42,
           "width": 163.15,
@@ -154,10 +154,10 @@
           "size": 10
         },
         {
-          "text": "360",
+          "text": "362",
           "x": 1035,
           "y": 459,
-          "width": 68.0,
+          "width": 66.01,
           "size": 35
         },
         {
@@ -185,7 +185,7 @@
       "fonts": {
         "500": " &,-FHLMNPRabcdefghijklmnoprstuvwy\u00b7",
         "800": " 01236AMahmr",
-        "mono": " $-/0126ABCDEFGHIKLMNOPRSTUVWYabcdeghiklmnoprstuvw~\u00b7"
+        "mono": " $-/01236ABCDEFGHIKLMNOPRSTUVWYabcdeghiklmnoprstuvw~\u00b7"
       }
     },
     {
@@ -638,7 +638,7 @@
           "size": 34
         },
         {
-          "text": "LIVE GITHUB \u00b7 2026-12-01",
+          "text": "LIVE GITHUB \u00b7 2026-12-03",
           "x": 430.85,
           "y": 42,
           "width": 163.15,
@@ -652,10 +652,10 @@
           "size": 10
         },
         {
-          "text": "110",
-          "x": 63.11,
+          "text": "112",
+          "x": 63.7,
           "y": 155.0,
-          "width": 25.78,
+          "width": 24.6,
           "size": 19
         },
         {
@@ -738,9 +738,9 @@
       ],
       "fonts": {
         "500": " 1bcdeinoprstu",
-        "700": "01",
+        "700": "012",
         "800": " ,.BWbeikmnorsu",
-        "mono": " ,-./01246:ABCEGHIKLMNOPRSTUVabcdehiklmnorstuw\u00b7"
+        "mono": " ,-./012346:ABCEGHIKLMNOPRSTUVabcdehiklmnorstuw\u00b7"
       }
     },
     {
@@ -763,7 +763,7 @@
           "size": 34
         },
         {
-          "text": "LIVE GITHUB \u00b7 2026-12-01",
+          "text": "LIVE GITHUB \u00b7 2026-12-03",
           "x": 430.85,
           "y": 42,
           "width": 163.15,
@@ -791,7 +791,7 @@
           "size": 15
         },
         {
-          "text": "64.9%",
+          "text": "64.8%",
           "x": 552.92,
           "y": 173,
           "width": 37.08,
@@ -805,7 +805,7 @@
           "size": 15
         },
         {
-          "text": "12.5%",
+          "text": "12.4%",
           "x": 552.92,
           "y": 211,
           "width": 37.08,
@@ -833,7 +833,7 @@
           "size": 15
         },
         {
-          "text": "6.4%",
+          "text": "6.3%",
           "x": 560.34,
           "y": 287,
           "width": 29.66,
@@ -847,7 +847,7 @@
           "size": 15
         },
         {
-          "text": "2.6%",
+          "text": "2.7%",
           "x": 560.34,
           "y": 325,
           "width": 29.66,
@@ -886,7 +886,7 @@
         "500": " Obcdefiklnoprstuwx\u00b7",
         "700": "CHJOPSTacehinoprtvy",
         "800": " ,.JLSabceginprstuvy",
-        "mono": " %,-./01234569ABEFGHILNOSTUVYcefilnoprsty\u00b7"
+        "mono": " %,-./012345678ABEFGHILNOSTUVYcefilnoprsty\u00b7"
       }
     },
     {
@@ -909,17 +909,17 @@
           "size": 34
         },
         {
-          "text": "LIVE GITHUB \u00b7 2026-12-01",
+          "text": "LIVE GITHUB \u00b7 2026-12-03",
           "x": 1080.85,
           "y": 42,
           "width": 163.15,
           "size": 11
         },
         {
-          "text": "360",
-          "x": 167.54,
+          "text": "362",
+          "x": 169.08,
           "y": 215,
-          "width": 104.92,
+          "width": 101.84,
           "size": 54
         },
         {
@@ -930,10 +930,10 @@
           "size": 12
         },
         {
-          "text": "2",
-          "x": 623.45,
+          "text": "3",
+          "x": 623.5,
           "y": 215,
-          "width": 33.1,
+          "width": 32.99,
           "size": 54
         },
         {
@@ -958,14 +958,14 @@
           "size": 12
         },
         {
-          "text": "2025-11-30 \u2014 2026-12-01",
+          "text": "2025-11-30 \u2014 2026-12-03",
           "x": 141.82,
           "y": 282,
           "width": 156.35,
           "size": 11
         },
         {
-          "text": "30 Nov 2026 \u2014 01 Dec 2026",
+          "text": "30 Nov 2026 \u2014 02 Dec 2026",
           "x": 562.75,
           "y": 282,
           "width": 154.5,
@@ -980,7 +980,7 @@
         }
       ],
       "fonts": {
-        "800": " .02356Ccdeimnopstuy",
+        "800": " .2356Ccdeimnopstuy",
         "mono": " -/0123567ABCDEGHIJKLNORSTUVcelouv\u00b7\u2014"
       }
     },
@@ -1004,7 +1004,7 @@
           "size": 34
         },
         {
-          "text": "LIVE GITHUB \u00b7 2026-12-01",
+          "text": "LIVE GITHUB \u00b7 2026-12-03",
           "x": 1080.85,
           "y": 42,
           "width": 163.15,
@@ -1176,7 +1176,7 @@
           "size": 34
         },
         {
-          "text": "LIVE GITHUB \u00b7 2026-12-01",
+          "text": "LIVE GITHUB \u00b7 2026-12-03",
           "x": 1080.85,
           "y": 42,
           "width": 163.15,
@@ -1184,20 +1184,20 @@
         },
         {
           "text": "PEAK / 29 contribs",
-          "x": 230,
+          "x": 194,
           "y": 125.0,
           "width": 122.36,
           "size": 11
         },
         {
-          "text": "2026-10-03",
+          "text": "2026-10-05",
           "x": 72,
           "y": 399,
           "width": 67.98,
           "size": 11
         },
         {
-          "text": "2026-12-01",
+          "text": "2026-12-03",
           "x": 1142.02,
           "y": 399,
           "width": 67.98,
@@ -1213,7 +1213,7 @@
       ],
       "fonts": {
         "800": " .Taefghinopsuw",
-        "mono": " -/0123679ABCDEGHIKLPSTUVYabceghijlmnoprstuy\u00b7"
+        "mono": " -/01235679ABCDEGHIKLPSTUVYabceghijlmnoprstuy\u00b7"
       }
     },
     {
@@ -1236,7 +1236,7 @@
           "size": 34
         },
         {
-          "text": "LIVE GITHUB \u00b7 2026-12-01",
+          "text": "LIVE GITHUB \u00b7 2026-12-03",
           "x": 1080.85,
           "y": 42,
           "width": 163.15,
@@ -1257,7 +1257,7 @@
           "size": 17
         },
         {
-          "text": "110 / 500",
+          "text": "112 / 500",
           "x": 88.41,
           "y": 371,
           "width": 61.18,
