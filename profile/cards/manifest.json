@@ -14,7 +14,7 @@
           "size": 12
         },
         {
-          "text": "LIVE GITHUB \u00b7 2026-12-05",
+          "text": "LIVE GITHUB \u00b7 2026-12-06",
           "x": 1076.85,
           "y": 42,
           "width": 163.15,
@@ -185,7 +185,7 @@
       "fonts": {
         "500": " &,-FHLMNPRabcdefghijklmnoprstuvwy\u00b7",
         "800": " 01236AMahmr",
-        "mono": " $-/01256ABCDEFGHIKLMNOPRSTUVWYabcdeghiklmnoprstuvw~\u00b7"
+        "mono": " $-/0126ABCDEFGHIKLMNOPRSTUVWYabcdeghiklmnoprstuvw~\u00b7"
       }
     },
     {
@@ -638,7 +638,7 @@
           "size": 34
         },
         {
-          "text": "LIVE GITHUB \u00b7 2026-12-05",
+          "text": "LIVE GITHUB \u00b7 2026-12-06",
           "x": 430.85,
           "y": 42,
           "width": 163.15,
@@ -740,7 +740,7 @@
         "500": " 1bcdeinoprstu",
         "700": "012",
         "800": " ,.BWbeikmnorsu",
-        "mono": " ,-./012456:ABCEGHIKLMNOPRSTUVabcdehiklmnorstuw\u00b7"
+        "mono": " ,-./01246:ABCEGHIKLMNOPRSTUVabcdehiklmnorstuw\u00b7"
       }
     },
     {
@@ -763,7 +763,7 @@
           "size": 34
         },
         {
-          "text": "LIVE GITHUB \u00b7 2026-12-05",
+          "text": "LIVE GITHUB \u00b7 2026-12-06",
           "x": 430.85,
           "y": 42,
           "width": 163.15,
@@ -909,7 +909,7 @@
           "size": 34
         },
         {
-          "text": "LIVE GITHUB \u00b7 2026-12-05",
+          "text": "LIVE GITHUB \u00b7 2026-12-06",
           "x": 1080.85,
           "y": 42,
           "width": 163.15,
@@ -958,7 +958,7 @@
           "size": 12
         },
         {
-          "text": "2025-11-30 \u2014 2026-12-05",
+          "text": "2025-12-07 \u2014 2026-12-06",
           "x": 141.82,
           "y": 282,
           "width": 156.35,
@@ -981,7 +981,7 @@
       ],
       "fonts": {
         "800": " .02356Ccdeimnopstuy",
-        "mono": " -/0123567ABCEGHIJKLNORSTUVacdehiklnorstuvw\u00b7\u2014"
+        "mono": " -/012567ABCEGHIJKLNORSTUVacdehiklnorstuvw\u00b7\u2014"
       }
     },
     {
@@ -1004,7 +1004,7 @@
           "size": 34
         },
         {
-          "text": "LIVE GITHUB \u00b7 2026-12-05",
+          "text": "LIVE GITHUB \u00b7 2026-12-06",
           "x": 1080.85,
           "y": 42,
           "width": 163.15,
@@ -1019,84 +1019,84 @@
         },
         {
           "text": "Jan",
-          "x": 180,
+          "x": 159,
           "y": 174,
           "width": 20.39,
           "size": 11
         },
         {
           "text": "Feb",
-          "x": 285,
+          "x": 264,
           "y": 174,
           "width": 20.39,
           "size": 11
         },
         {
           "text": "Mar",
-          "x": 369,
+          "x": 348,
           "y": 174,
           "width": 20.39,
           "size": 11
         },
         {
           "text": "Apr",
-          "x": 453,
+          "x": 432,
           "y": 174,
           "width": 20.39,
           "size": 11
         },
         {
           "text": "May",
-          "x": 537,
+          "x": 516,
           "y": 174,
           "width": 20.39,
           "size": 11
         },
         {
           "text": "Jun",
-          "x": 642,
+          "x": 621,
           "y": 174,
           "width": 20.39,
           "size": 11
         },
         {
           "text": "Jul",
-          "x": 726,
+          "x": 705,
           "y": 174,
           "width": 20.39,
           "size": 11
         },
         {
           "text": "Aug",
-          "x": 810,
+          "x": 789,
           "y": 174,
           "width": 20.39,
           "size": 11
         },
         {
           "text": "Sep",
-          "x": 915,
+          "x": 894,
           "y": 174,
           "width": 20.39,
           "size": 11
         },
         {
           "text": "Oct",
-          "x": 999,
+          "x": 978,
           "y": 174,
           "width": 20.39,
           "size": 11
         },
         {
           "text": "Nov",
-          "x": 1104,
+          "x": 1083,
           "y": 174,
           "width": 20.39,
           "size": 11
         },
         {
           "text": "Dec",
-          "x": 1188,
+          "x": 1167,
           "y": 174,
           "width": 20.39,
           "size": 11
@@ -1153,7 +1153,7 @@
       ],
       "fonts": {
         "800": " .AOabceiklmnorty",
-        "mono": " -/012356ABCDEFGHIJKLMNOPRSTUVWabcdefghilnoprstuvy\u00b7"
+        "mono": " -/01236ABCDEFGHIJKLMNOPRSTUVWabcdefghilnoprstuvy\u00b7"
       }
     },
     {
@@ -1176,7 +1176,7 @@
           "size": 34
         },
         {
-          "text": "LIVE GITHUB \u00b7 2026-12-05",
+          "text": "LIVE GITHUB \u00b7 2026-12-06",
           "x": 1080.85,
           "y": 42,
           "width": 163.15,
@@ -1184,20 +1184,20 @@
         },
         {
           "text": "PEAK / 29 contribs",
-          "x": 158,
+          "x": 140,
           "y": 125.0,
           "width": 122.36,
           "size": 11
         },
         {
-          "text": "2026-10-07",
+          "text": "2026-10-08",
           "x": 72,
           "y": 399,
           "width": 67.98,
           "size": 11
         },
         {
-          "text": "2026-12-05",
+          "text": "2026-12-06",
           "x": 1142.02,
           "y": 399,
           "width": 67.98,
@@ -1213,7 +1213,7 @@
       ],
       "fonts": {
         "800": " .Taefghinopsuw",
-        "mono": " -/0125679ABCDEGHIKLPSTUVYabceghijlmnoprstuy\u00b7"
+        "mono": " -/0126789ABCDEGHIKLPSTUVYabceghijlmnoprstuy\u00b7"
       }
     },
     {
@@ -1236,7 +1236,7 @@
           "size": 34
         },
         {
-          "text": "LIVE GITHUB \u00b7 2026-12-05",
+          "text": "LIVE GITHUB \u00b7 2026-12-06",
           "x": 1080.85,
           "y": 42,
           "width": 163.15,
