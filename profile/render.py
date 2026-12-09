@@ -20,6 +20,7 @@ import os
 from pathlib import Path
 import random
 import re
+import subprocess
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -49,11 +50,34 @@ FONTS = {key: TTFont(path, recalcTimestamp=False) for key, path in FONT_FILES.it
 logging.getLogger('fontTools.subset').setLevel(logging.ERROR)
 
 
+def github_token():
+    token = os.getenv('GITHUB_TOKEN') or os.getenv('GH_TOKEN')
+    if token:
+        return token.strip()
+    try:
+        result = subprocess.run(
+            ['gh', 'auth', 'token'],
+            capture_output=True, text=True, timeout=5, check=False,
+        )
+        if result.returncode == 0 and result.stdout.strip():
+            return result.stdout.strip()
+    except (FileNotFoundError, OSError, subprocess.SubprocessError):
+        pass
+    return None
+
+
 def request(url, payload=None):
     headers = {'User-Agent': f'{USER}-profile-cards', 'Accept': 'application/json'}
+    token = github_token() if url.startswith('https://api.github.com/') else None
     if url == 'https://api.github.com/graphql':
-        headers['Authorization'] = 'Bearer ' + os.environ['GITHUB_TOKEN']
+        if not token:
+            raise ValueError('GITHUB_TOKEN is required for GitHub GraphQL')
+        headers['Authorization'] = 'Bearer ' + token
         headers['Content-Type'] = 'application/json'
+    elif url.startswith('https://api.github.com/'):
+        headers['Accept'] = 'application/vnd.github+json'
+        if token:
+            headers['Authorization'] = 'Bearer ' + token
     req = urllib.request.Request(url, data=json.dumps(payload).encode() if payload else None, headers=headers)
     with urllib.request.urlopen(req, timeout=25) as response:
         return response.read()
@@ -102,8 +126,127 @@ def sample_data():
             'projects': CFG['projects']}
 
 
+class CalendarParser(HTMLParser):
+    """Read GitHub contribution calendar cells and their tooltip counts."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.cells = {}
+        self.tips = {}
+        self.tip_id = None
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        day = attrs.get('data-date')
+        if day and 'data-level' in attrs:
+            self.cells[day] = {
+                'date': day,
+                'count': int(attrs['data-count']) if 'data-count' in attrs else None,
+                'id': attrs.get('id', ''),
+            }
+        if tag == 'tool-tip' and attrs.get('for'):
+            self.tip_id = attrs['for']
+            self.tips[self.tip_id] = ''
+
+    def handle_data(self, value):
+        if self.tip_id:
+            self.tips[self.tip_id] += value
+
+    def handle_endtag(self, tag):
+        if tag == 'tool-tip':
+            self.tip_id = None
+
+    def days(self):
+        result = []
+        for day in sorted(self.cells.values(), key=lambda item: item['date']):
+            count = day['count']
+            if count is None:
+                tip = self.tips.get(day['id'], '').strip()
+                match = re.match(r'([\d,]+) contributions?\b', tip, re.I)
+                if match:
+                    count = int(match[1].replace(',', ''))
+                elif re.match(r'No contributions?\b', tip, re.I):
+                    count = 0
+                else:
+                    raise ValueError(f'Missing contribution count for {day["date"]}')
+            result.append({'date': day['date'], 'count': count})
+        if not result:
+            raise ValueError('No contribution days found')
+        return result
+
+
+LANG_COLORS = {
+    'JavaScript': '#f1e05a', 'TypeScript': '#3178c6', 'Python': '#3572A5', 'PHP': '#4F5D95',
+    'Dart': '#00B4AB', 'HTML': '#e34c26', 'CSS': '#663399', 'Rust': '#dea584',
+    'Shell': '#89e051', 'Go': '#00ADD8', 'Java': '#b07219', 'C++': '#f34b7d',
+    'C': '#555555', 'C#': '#178600', 'Ruby': '#701516', 'Kotlin': '#A97BFF',
+    'Swift': '#F05138', 'PowerShell': '#012456', 'Dockerfile': '#384d54',
+}
+
+
+def fetch_public_data(cached_data=None):
+    """Fetch public live stats via GitHub REST API and contributions HTML when GraphQL is unavailable."""
+    user = json.loads(request(f'https://api.github.com/users/{USER}').decode('utf-8'))
+    repos = []
+    page = 1
+    while True:
+        batch = json.loads(request(f'https://api.github.com/users/{USER}/repos?per_page=100&type=owner&sort=pushed&page={page}').decode('utf-8'))
+        if not batch:
+            break
+        repos.extend(batch)
+        if len(batch) < 100:
+            break
+        page += 1
+    parser = CalendarParser()
+    parser.feed(request(f'https://github.com/users/{USER}/contributions').decode('utf-8'))
+    days = parser.days()
+    known_colors = {l['name']: l['color'] for l in (cached_data or {}).get('languages', []) if l.get('name') and l.get('color')}
+    langs = Counter()
+    for repo in repos:
+        if repo.get('fork'):
+            continue
+        try:
+            repo_langs = json.loads(request(repo['languages_url']).decode('utf-8'))
+            for name, size in repo_langs.items():
+                langs[name] += size
+        except (urllib.error.URLError, ValueError, KeyError, OSError):
+            if repo.get('language'):
+                langs[repo['language']] += max(1, repo.get('size', 1) * 1024)
+    if not langs and cached_data:
+        for item in cached_data.get('languages', []):
+            langs[item['name']] = item['bytes']
+    prs = cached_data.get('prs', 0) if cached_data else 0
+    issues = cached_data.get('issues', 0) if cached_data else 0
+    try:
+        prs = json.loads(request(f'https://api.github.com/search/issues?q=author:{USER}+type:pr&per_page=1').decode('utf-8'))['total_count']
+        issues = json.loads(request(f'https://api.github.com/search/issues?q=author:{USER}+type:issue&per_page=1').decode('utf-8'))['total_count']
+    except (urllib.error.URLError, ValueError, KeyError, OSError):
+        pass
+    data = {
+        'username': USER, 'source': 'live', 'as_of': TODAY.isoformat(), 'days': days,
+        'commits': sum(d['count'] for d in days), 'prs': prs, 'issues': issues,
+        'stars': sum(r.get('stargazers_count', 0) for r in repos),
+        'followers': user['followers'], 'repos': user['public_repos'],
+        'contributed': (cached_data or {}).get('contributed', 0),
+        'created': user['created_at'][:10],
+        'languages': [{'name': n, 'bytes': b, 'color': known_colors.get(n) or LANG_COLORS.get(n) or MUTED} for n, b in langs.most_common()],
+        'projects': [],
+    }
+    for chosen in CFG['projects'][:4]:
+        latest = next((r for r in repos if r['name'] == chosen['name']), {})
+        merged = {**chosen}
+        if latest:
+            merged['description'] = latest.get('description') or chosen.get('description')
+            merged['pushed_at'] = latest.get('pushed_at') or chosen.get('pushed_at')
+            merged['stargazerCount'] = latest.get('stargazers_count', 0)
+            if latest.get('language'):
+                merged['language'] = latest['language']
+        data['projects'].append(merged)
+    return data
+
+
 def fetch_data():
-    if not OFFLINE and os.getenv('GITHUB_TOKEN'):
+    token = github_token()
+    if not OFFLINE and token:
         try:
             raw = graphql(QUERY, {'login': USER, 'after': None})
             repos = raw['repositories']['nodes'][:]
@@ -139,14 +282,22 @@ def fetch_data():
                 raise ValueError('Invalid contribution calendar')
             return data
         except (urllib.error.URLError, ValueError, KeyError, OSError) as error:
-            print(f'GraphQL unavailable ({type(error).__name__}); using a labelled fallback.')
+            print(f'GraphQL unavailable ({type(error).__name__}); falling back to public GitHub API.')
     cached = HERE / 'cards/data.json'
+    cached_data = None
     if not OFFLINE and cached.exists():
-        data = json.loads(cached.read_text(encoding='utf-8'))
-        if data.get('username')==USER and data.get('source') in ('live', 'cached'):
-            data['source'] = 'cached'
-            return data
-    print('SAMPLE DATA: no live GraphQL response. Set GITHUB_TOKEN for actual statistics.')
+        loaded = json.loads(cached.read_text(encoding='utf-8'))
+        if loaded.get('username') == USER and loaded.get('source') in ('live', 'cached'):
+            cached_data = loaded
+    if not OFFLINE:
+        try:
+            return fetch_public_data(cached_data)
+        except (urllib.error.URLError, ValueError, KeyError, OSError) as error:
+            print(f'Public GitHub API unavailable ({type(error).__name__}); using a labelled fallback.')
+    if cached_data is not None:
+        cached_data['source'] = 'cached'
+        return cached_data
+    print('SAMPLE DATA: no live GitHub response. Set GITHUB_TOKEN for actual statistics.')
     return sample_data()
 
 
@@ -818,13 +969,15 @@ def footer():
     return c
 
 
-def write_readme(data):
+def write_readme(data, awards=None):
     def img(file,alt,w='100%'):
         return f'<img src="./profile/cards/{file}.svg" width="{w}" alt="{escape(alt,quote=True)}" />'
+    stats_alt = 'GitHub stats · log-scaled isometric bars' if data.get('source') != 'sample' else 'GitHub stats · sample values are explicitly labelled'
+    awards_alt = 'GitHub achievements · original illustrated glyphs' if (awards and awards.get('source') == 'live') else 'GitHub achievements; sample badges are labelled'
     lines=['<!-- Generated by profile/render.py. Edit profile/config.json, then render. -->','<div align="center">','',img('01-header',f'{CFG["name"]} · {CFG["role"]}'),'',
            f'<img src="https://komarev.com/ghpvc/?username={USER}&amp;color=FF8A3D&amp;style=flat-square&amp;label=PROFILE+VIEWS" alt="Profile views" />','',img('02-about','About me, presented as a chat conversation'),'',img('03-tech','36 tools across three animated rings'),'',
-           img('04-stats','GitHub stats · sample values are explicitly labelled','49%'),img('05-languages','Most used languages by repository bytes','49%'),'']
-    for name,alt in [('06-streak','Contribution totals and current and longest streaks'),('07-tetris','Contribution Tetris calendar'),('08-activity','Daily contribution activity for the last 60 days'),('09-trophies','Local milestone trophy cabinet'),('10-achievements','GitHub achievements; sample badges are labelled')]:
+           img('04-stats',stats_alt,'49%'),img('05-languages','Most used languages by repository bytes','49%'),'']
+    for name,alt in [('06-streak','Contribution totals and current and longest streaks'),('07-tetris','Contribution Tetris calendar'),('08-activity','Daily contribution activity for the last 60 days'),('09-trophies','Local milestone trophy cabinet'),('10-achievements',awards_alt)]:
         lines.extend([img(name,alt),''])
     for i,repo in enumerate(data['projects'][:4],1):
         url=repo.get('url') or f'https://github.com/{USER}/{repo["name"]}'
@@ -857,7 +1010,7 @@ def main():
     (OUT/'data.json').write_text(json.dumps(data,indent=2)+'\n',encoding='utf-8')
     (OUT/'achievements.json').write_text(json.dumps(awards,indent=2)+'\n',encoding='utf-8')
     (OUT/'manifest.json').write_text(json.dumps({'static':STATIC,'cards':manifest},indent=2)+'\n',encoding='utf-8')
-    write_readme(data)
+    write_readme(data, awards)
     print(f'Rendered {len(cards)} cards into {OUT}. Data: {data["source"]}. Static: {STATIC}.')
 
 

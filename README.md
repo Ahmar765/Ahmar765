@@ -9,7 +9,7 @@
 
 <img src="./profile/cards/03-tech.svg" width="100%" alt="36 tools across three animated rings" />
 
-<img src="./profile/cards/04-stats.svg" width="49%" alt="GitHub stats · sample values are explicitly labelled" />
+<img src="./profile/cards/04-stats.svg" width="49%" alt="GitHub stats · log-scaled isometric bars" />
 <img src="./profile/cards/05-languages.svg" width="49%" alt="Most used languages by repository bytes" />
 
 <img src="./profile/cards/06-streak.svg" width="100%" alt="Contribution totals and current and longest streaks" />

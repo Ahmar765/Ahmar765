@@ -54,6 +54,31 @@ class DataTests(unittest.TestCase):
         self.assertEqual(data['source'],'sample')
         self.assertEqual(len(data['days']),365)
 
+    def test_public_rest_fallback_fetches_followers_and_stars_without_token(self):
+        user={'followers':5,'public_repos':18,'created_at':'2023-08-27T12:49:33Z'}
+        repos=[{'name':'Reporting-System','fork':False,'stargazers_count':3,'description':'Desc','pushed_at':'2026-12-09T00:00:00Z','language':'TypeScript','languages_url':'https://api.github.com/repos/u/Reporting-System/languages'}]
+        langs={'TypeScript':400,'Python':100}
+        cal='<table><td data-date="2026-12-08" data-level="1" id="c1"></td><tool-tip for="c1">4 contributions on December 8.</tool-tip></table>'
+        def fake_req(url,payload=None):
+            if url.endswith('/users/'+r.USER): return json.dumps(user).encode()
+            if '/repos?' in url and 'page=1' in url: return json.dumps(repos).encode()
+            if '/repos?' in url: return b'[]'
+            if url.endswith('/languages'): return json.dumps(langs).encode()
+            if url.endswith('/contributions'): return cal.encode()
+            if 'type:pr' in url: return json.dumps({'total_count':2}).encode()
+            if 'type:issue' in url: return json.dumps({'total_count':1}).encode()
+            raise AssertionError(url)
+        with patch.object(r,'OFFLINE',False),patch.object(r,'github_token',return_value=None),patch.object(r,'request',side_effect=fake_req):
+            d=r.fetch_data()
+        self.assertEqual(d['source'],'live')
+        self.assertEqual(d['followers'],5)
+        self.assertEqual(d['stars'],3)
+        self.assertEqual(d['repos'],18)
+        self.assertEqual(d['prs'],2)
+        self.assertEqual(d['issues'],1)
+        self.assertEqual(d['commits'],4)
+        self.assertEqual(d['languages'][0]['name'],'TypeScript')
+
 
 class ArtifactTests(unittest.TestCase):
     @classmethod

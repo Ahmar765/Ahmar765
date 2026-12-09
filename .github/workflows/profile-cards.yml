@@ -2,7 +2,7 @@ name: Render profile cards
 
 on:
   schedule:
-    - cron: '23 6 * * *'
+    - cron: '23 */4 * * *'
   workflow_dispatch:
   push:
     paths:
@@ -28,14 +28,14 @@ jobs:
         run: python -m pip install fonttools pillow
       - name: Render every card
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GH_PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
         run: python profile/render.py
       - name: Commit changed cards only
         shell: bash
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- profile/cards
+          git add -- profile/cards README.md profile/preview.html
           if ! git diff --cached --quiet; then
             git commit -m 'chore: refresh profile cards [skip ci]'
             git push
