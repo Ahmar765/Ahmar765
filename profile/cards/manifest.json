@@ -154,10 +154,10 @@
           "size": 10
         },
         {
-          "text": "392",
+          "text": "393",
           "x": 1035,
           "y": 459,
-          "width": 65.87,
+          "width": 65.8,
           "size": 35
         },
         {
@@ -184,7 +184,7 @@
       ],
       "fonts": {
         "500": " &,-FHLMNPRabcdefghijklmnoprstuvwy\u00b7",
-        "800": " 0123589AMahmr",
+        "800": " 013589AMahmr",
         "mono": " $-/01269ABCDEFGHIKLMNOPRSTUVWYabcdeghiklmnoprstuvw~\u00b7"
       }
     },
@@ -652,10 +652,10 @@
           "size": 10
         },
         {
-          "text": "128",
-          "x": 60.75,
+          "text": "129",
+          "x": 60.79,
           "y": 155.0,
-          "width": 30.5,
+          "width": 30.42,
           "size": 19
         },
         {
@@ -666,10 +666,10 @@
           "size": 12
         },
         {
-          "text": "1",
-          "x": 149.71,
-          "y": 264.74356709076994,
-          "width": 6.57,
+          "text": "0",
+          "x": 146.68,
+          "y": 283.0,
+          "width": 12.64,
           "size": 19
         },
         {
@@ -722,10 +722,10 @@
           "size": 11
         },
         {
-          "text": "2 repositories contributed to",
+          "text": "1 repositories contributed to",
           "x": 40,
           "y": 417,
-          "width": 204.93,
+          "width": 200.98,
           "size": 15
         },
         {
@@ -737,8 +737,8 @@
         }
       ],
       "fonts": {
-        "500": " 2bcdeinoprstu",
-        "700": "0128",
+        "500": " 1bcdeinoprstu",
+        "700": "0129",
         "800": " ,.BWbeikmnorsu",
         "mono": " ,-./012469:ABCEGHIKLMNOPRSTUVabcdehiklmnorstuw\u00b7"
       }
@@ -916,10 +916,10 @@
           "size": 11
         },
         {
-          "text": "392",
-          "x": 169.19,
+          "text": "393",
+          "x": 169.24,
           "y": 215,
-          "width": 101.63,
+          "width": 101.52,
           "size": 54
         },
         {
@@ -944,10 +944,10 @@
           "size": 12
         },
         {
-          "text": "4",
-          "x": 1047.77,
+          "text": "5",
+          "x": 1048.39,
           "y": 215,
-          "width": 34.45,
+          "width": 33.21,
           "size": 54
         },
         {
@@ -972,7 +972,7 @@
           "size": 10
         },
         {
-          "text": "18 Jul 2026 \u2014 21 Jul 2026",
+          "text": "17 Jul 2026 \u2014 21 Jul 2026",
           "x": 987.75,
           "y": 282,
           "width": 154.5,
@@ -980,8 +980,8 @@
         }
       ],
       "fonts": {
-        "800": " .2349Ccdeimnopstuy",
-        "mono": " -/01256789ABCDEGHIJKLNORSTUVcelu\u00b7\u2014"
+        "800": " .359Ccdeimnopstuy",
+        "mono": " -/0125679ABCDEGHIJKLNORSTUVcelu\u00b7\u2014"
       }
     },
     {
@@ -1257,7 +1257,7 @@
           "size": 17
         },
         {
-          "text": "128 / 500",
+          "text": "129 / 500",
           "x": 88.41,
           "y": 371,
           "width": 61.18,
@@ -1299,7 +1299,7 @@
           "size": 17
         },
         {
-          "text": "1 / 5",
+          "text": "0 / 5",
           "x": 450.0,
           "y": 371,
           "width": 33.99,
