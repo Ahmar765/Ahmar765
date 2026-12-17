@@ -154,10 +154,10 @@
           "size": 10
         },
         {
-          "text": "396",
+          "text": "401",
           "x": 1035,
           "y": 459,
-          "width": 67.59,
+          "width": 58.38,
           "size": 35
         },
         {
@@ -184,7 +184,7 @@
       ],
       "fonts": {
         "500": " &,-FHLMNPRabcdefghijklmnoprstuvwy\u00b7",
-        "800": " 0135689AMahmr",
+        "800": " 01458AMahmr",
         "mono": " $-/01267ABCDEFGHIKLMNOPRSTUVWYabcdeghiklmnoprstuvw~\u00b7"
       }
     },
@@ -916,10 +916,10 @@
           "size": 11
         },
         {
-          "text": "396",
-          "x": 167.86,
+          "text": "401",
+          "x": 174.96,
           "y": 215,
-          "width": 104.27,
+          "width": 90.07,
           "size": 54
         },
         {
@@ -930,10 +930,10 @@
           "size": 12
         },
         {
-          "text": "0",
-          "x": 621.91,
+          "text": "1",
+          "x": 630.28,
           "y": 215,
-          "width": 36.18,
+          "width": 19.44,
           "size": 54
         },
         {
@@ -965,10 +965,10 @@
           "size": 11
         },
         {
-          "text": "No active streak in this window",
-          "x": 544.21,
+          "text": "17 Dec 2026 \u2014 17 Dec 2026",
+          "x": 562.75,
           "y": 282,
-          "width": 191.58,
+          "width": 154.5,
           "size": 10
         },
         {
@@ -980,8 +980,8 @@
         }
       ],
       "fonts": {
-        "800": " .03569Ccdeimnopstuy",
-        "mono": " -/0124567ABCEGHIJKLNORSTUVacdehiklnorstuvw\u00b7\u2014"
+        "800": " .0145Ccdeimnopstuy",
+        "mono": " -/0124567ABCDEGHIJKLNORSTUVcelu\u00b7\u2014"
       }
     },
     {
