@@ -154,10 +154,10 @@
           "size": 10
         },
         {
-          "text": "407",
+          "text": "409",
           "x": 1035,
           "y": 459,
-          "width": 63.88,
+          "width": 68.81,
           "size": 35
         },
         {
@@ -184,7 +184,7 @@
       ],
       "fonts": {
         "500": " &,-FHLMNPRabcdefghijklmnoprstuvwy\u00b7",
-        "800": " 014579AMahmr",
+        "800": " 01459AMahmr",
         "mono": " $-/01269ABCDEFGHIKLMNOPRSTUVWYabcdeghiklmnoprstuvw~\u00b7"
       }
     },
@@ -652,10 +652,10 @@
           "size": 10
         },
         {
-          "text": "131",
-          "x": 63.67,
+          "text": "133",
+          "x": 61.2,
           "y": 155.0,
-          "width": 24.66,
+          "width": 29.6,
           "size": 19
         },
         {
@@ -722,10 +722,10 @@
           "size": 11
         },
         {
-          "text": "1 repositories contributed to",
+          "text": "2 repositories contributed to",
           "x": 40,
           "y": 417,
-          "width": 200.98,
+          "width": 204.93,
           "size": 15
         },
         {
@@ -737,7 +737,7 @@
         }
       ],
       "fonts": {
-        "500": " 1bcdeinoprstu",
+        "500": " 2bcdeinoprstu",
         "700": "013",
         "800": " ,.BWbeikmnorsu",
         "mono": " ,-./012469:ABCEGHIKLMNOPRSTUVabcdehiklmnorstuw\u00b7"
@@ -916,10 +916,10 @@
           "size": 11
         },
         {
-          "text": "407",
-          "x": 170.72,
+          "text": "409",
+          "x": 166.92,
           "y": 215,
-          "width": 98.55,
+          "width": 106.16,
           "size": 54
         },
         {
@@ -930,10 +930,10 @@
           "size": 12
         },
         {
-          "text": "0",
-          "x": 621.91,
+          "text": "1",
+          "x": 630.28,
           "y": 215,
-          "width": 36.18,
+          "width": 19.44,
           "size": 54
         },
         {
@@ -965,10 +965,10 @@
           "size": 11
         },
         {
-          "text": "No active streak in this window",
-          "x": 544.21,
+          "text": "29 Dec 2026 \u2014 29 Dec 2026",
+          "x": 562.75,
           "y": 282,
-          "width": 191.58,
+          "width": 154.5,
           "size": 10
         },
         {
@@ -980,8 +980,8 @@
         }
       ],
       "fonts": {
-        "800": " .0457Ccdeimnopstuy",
-        "mono": " -/01256789ABCEGHIJKLNORSTUVacdehiklnorstuvw\u00b7\u2014"
+        "800": " .01459Ccdeimnopstuy",
+        "mono": " -/01256789ABCDEGHIJKLNORSTUVcelu\u00b7\u2014"
       }
     },
     {
@@ -1250,7 +1250,7 @@
           "size": 17
         },
         {
-          "text": "131 / 500",
+          "text": "133 / 500",
           "x": 88.41,
           "y": 371,
           "width": 61.18,
