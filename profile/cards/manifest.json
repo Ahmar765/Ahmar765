@@ -154,10 +154,10 @@
           "size": 10
         },
         {
-          "text": "409",
+          "text": "410",
           "x": 1035,
           "y": 459,
-          "width": 68.81,
+          "width": 58.38,
           "size": 35
         },
         {
@@ -916,10 +916,10 @@
           "size": 11
         },
         {
-          "text": "409",
-          "x": 166.92,
+          "text": "410",
+          "x": 174.96,
           "y": 215,
-          "width": 106.16,
+          "width": 90.07,
           "size": 54
         },
         {
@@ -930,10 +930,10 @@
           "size": 12
         },
         {
-          "text": "0",
-          "x": 621.91,
+          "text": "1",
+          "x": 630.28,
           "y": 215,
-          "width": 36.18,
+          "width": 19.44,
           "size": 54
         },
         {
@@ -965,10 +965,10 @@
           "size": 11
         },
         {
-          "text": "No active streak in this window",
-          "x": 544.21,
+          "text": "31 Dec 2026 \u2014 31 Dec 2026",
+          "x": 562.75,
           "y": 282,
-          "width": 191.58,
+          "width": 154.5,
           "size": 10
         },
         {
@@ -980,8 +980,8 @@
         }
       ],
       "fonts": {
-        "800": " .0459Ccdeimnopstuy",
-        "mono": " -/01235678ABCEGHIJKLNORSTUVacdehiklnorstuvw\u00b7\u2014"
+        "800": " .0145Ccdeimnopstuy",
+        "mono": " -/01235678ABCDEGHIJKLNORSTUVcelu\u00b7\u2014"
       }
     },
     {
