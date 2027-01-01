@@ -14,7 +14,7 @@
           "size": 12
         },
         {
-          "text": "LIVE GITHUB \u00b7 2026-12-31",
+          "text": "LIVE GITHUB \u00b7 2027-01-01",
           "x": 1076.85,
           "y": 42,
           "width": 163.15,
@@ -185,7 +185,7 @@
       "fonts": {
         "500": " &,-FHLMNPRabcdefghijklmnoprstuvwy\u00b7",
         "800": " 01459AMahmr",
-        "mono": " $-/01236ABCDEFGHIKLMNOPRSTUVWYabcdeghiklmnoprstuvw~\u00b7"
+        "mono": " $-/0127ABCDEFGHIKLMNOPRSTUVWYabcdeghiklmnoprstuvw~\u00b7"
       }
     },
     {
@@ -638,7 +638,7 @@
           "size": 34
         },
         {
-          "text": "LIVE GITHUB \u00b7 2026-12-31",
+          "text": "LIVE GITHUB \u00b7 2027-01-01",
           "x": 430.85,
           "y": 42,
           "width": 163.15,
@@ -740,7 +740,7 @@
         "500": " 2bcdeinoprstu",
         "700": "013",
         "800": " ,.BWbeikmnorsu",
-        "mono": " ,-./012346:ABCEGHIKLMNOPRSTUVabcdehiklmnorstuw\u00b7"
+        "mono": " ,-./01247:ABCEGHIKLMNOPRSTUVabcdehiklmnorstuw\u00b7"
       }
     },
     {
@@ -763,7 +763,7 @@
           "size": 34
         },
         {
-          "text": "LIVE GITHUB \u00b7 2026-12-31",
+          "text": "LIVE GITHUB \u00b7 2027-01-01",
           "x": 430.85,
           "y": 42,
           "width": 163.15,
@@ -886,7 +886,7 @@
         "500": " Obcdefiklnoprstuwx\u00b7",
         "700": "CHJOPSTacehinoprtvy",
         "800": " ,.JLSabceginprstuvy",
-        "mono": " %,-./01234689ABEFGHILNOSTUVYcefilnoprsty\u00b7"
+        "mono": " %,-./012346789ABEFGHILNOSTUVYcefilnoprsty\u00b7"
       }
     },
     {
@@ -909,7 +909,7 @@
           "size": 34
         },
         {
-          "text": "LIVE GITHUB \u00b7 2026-12-31",
+          "text": "LIVE GITHUB \u00b7 2027-01-01",
           "x": 1080.85,
           "y": 42,
           "width": 163.15,
@@ -958,7 +958,7 @@
           "size": 12
         },
         {
-          "text": "2025-12-28 \u2014 2026-12-31",
+          "text": "2025-12-28 \u2014 2027-01-01",
           "x": 141.82,
           "y": 282,
           "width": 156.35,
@@ -1004,7 +1004,7 @@
           "size": 34
         },
         {
-          "text": "LIVE GITHUB \u00b7 2026-12-31",
+          "text": "LIVE GITHUB \u00b7 2027-01-01",
           "x": 1080.85,
           "y": 42,
           "width": 163.15,
@@ -1095,6 +1095,13 @@
           "size": 11
         },
         {
+          "text": "Jan",
+          "x": 1188,
+          "y": 174,
+          "width": 20.39,
+          "size": 11
+        },
+        {
           "text": "Mon",
           "x": 48,
           "y": 221,
@@ -1146,7 +1153,7 @@
       ],
       "fonts": {
         "800": " .AOabceiklmnorty",
-        "mono": " -/01236ABCDEFGHIJKLMNOPRSTUVWabcdefghilnoprstuvy\u00b7"
+        "mono": " -/012367ABCDEFGHIJKLMNOPRSTUVWabcdefghilnoprstuvy\u00b7"
       }
     },
     {
@@ -1169,7 +1176,7 @@
           "size": 34
         },
         {
-          "text": "LIVE GITHUB \u00b7 2026-12-31",
+          "text": "LIVE GITHUB \u00b7 2027-01-01",
           "x": 1080.85,
           "y": 42,
           "width": 163.15,
@@ -1177,20 +1184,20 @@
         },
         {
           "text": "PEAK / 12 contribs",
-          "x": 662,
+          "x": 644,
           "y": 125.0,
           "width": 122.36,
           "size": 11
         },
         {
-          "text": "2026-11-02",
+          "text": "2026-11-03",
           "x": 72,
           "y": 399,
           "width": 67.98,
           "size": 11
         },
         {
-          "text": "2026-12-31",
+          "text": "2027-01-01",
           "x": 1142.02,
           "y": 399,
           "width": 67.98,
@@ -1229,7 +1236,7 @@
           "size": 34
         },
         {
-          "text": "LIVE GITHUB \u00b7 2026-12-31",
+          "text": "LIVE GITHUB \u00b7 2027-01-01",
           "x": 1080.85,
           "y": 42,
           "width": 163.15,
@@ -1393,7 +1400,7 @@
       "fonts": {
         "700": "CFIPRSYaeilmoprstuw",
         "800": " .Maeghilnostw",
-        "mono": " -./01235689;ABCEGHILMNOPRSTUVYZaceghilmnorstuy\u00b7"
+        "mono": " -./01235789;ABCEGHILMNOPRSTUVYZaceghilmnorstuy\u00b7"
       }
     },
     {
